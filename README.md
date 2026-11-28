@@ -1,5 +1,5 @@
 # PageRelay
-*Find it. Get it. Understand it. Pass it on.
+*Find it. Get it. Understand it. Pass it on.*
 
 ## Problem and intention
 Educational resources are underused, many learners lack quality learning materials, and there is a sustainability-literacy gap. PageRelay is a hackathon prototype for **UN SDG 12 (Responsible Consumption and Production), Education track**. The intention is to help existing textbooks serve more learners: check what exists, match copies, give teachers AI-drafted help they must approve, and let learners use only approved help. **No measured impact, savings or learning improvement is claimed.** It does not address out-of-school or dropout numbers.
