@@ -48,6 +48,7 @@ Node: tested on **Node 22**. Node's release schedule (checked 29 Nov 2026): Node
 ## Server settings (environment variables, server-side only)
 `AI_PROVIDER` (`anthropic`), `AI_API_KEY`, `AI_MODEL` (a current model name from Anthropic's docs; never hardcoded), `DEMO_PASSCODE`. Optional: `PORT`, `TRUST_PROXY` (number of proxies in front; **1 on Render**), `RATE_MAX_PER_MIN` (20), `PASSCODE_FAIL_MAX` (5) and `PASSCODE_FAIL_WINDOW_MIN` (15), `AI_DAILY_CAP` (200), `AI_TIMEOUT_MS` (25000), `AI_MAX_TOKENS` (4096). See `.env.example`. Never use a `VITE_` prefix for these.
 If `AI_API_KEY`, `AI_MODEL` or `DEMO_PASSCODE` is missing, live AI is off: `/api/ai` answers 503 and the app shows the failure. It never falls back to the mock.
+The Netlify build excludes only `AI_PROVIDER`, `AI_TIMEOUT_MS`, `AI_MAX_TOKENS`, and `PORT` from exact-value secret matching because they are non-secret settings with values that can appear in code or documentation. Credential scanning remains enabled.
 **Limits are in memory:** they reset when the server restarts, and each server instance counts separately. Rate limiting runs before the passcode check; wrong passcodes lock an address out after 5 tries per 15 minutes; a whole-server daily cap limits accepted AI calls. `AI_MAX_TOKENS` was chosen without a live test on a long page: test one before relying on it. Before enabling live AI, read Anthropic's current Usage Policy and its rules for services used by minors. Page text is never logged.
 
 ## Deployment (Express on one web service; not deployed yet)
