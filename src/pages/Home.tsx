@@ -36,7 +36,7 @@ export default function Home() {
       <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {SPACES.map(s => <article key={s.name} className="flex flex-col rounded-lg border border-rule bg-white p-4"><h3 className="font-serif text-lg font-bold">{s.name}</h3><p className="mt-1 flex-1 text-sm">{s.text}</p>
           <button className="mt-3 self-start rounded-md border border-book px-3 py-2 text-sm font-bold text-book hover:bg-book-tint" onClick={() => { setRole(s.role); nav(s.to); }}>Open as {s.role}</button></article>)}</div>
-      <p className="mt-4 max-w-prose text-sm"><Link className="font-bold text-book underline" to="/evidence">Evidence View</Link>: what the organisers' data shows about education, and what it cannot show. It says nothing about books.</p>
+      <p className="mt-4 max-w-prose text-sm"><Link className="font-bold text-book underline" to="/evidence">Evidence View</Link>: what national education figures can tell us and why a school book check starts with local counts.</p>
     </section>
     <div className="flex flex-wrap items-center gap-3 border-t border-rule pt-4"><button className="rounded-md border border-book px-3 py-2 text-sm text-book hover:bg-book-tint" onClick={async () => { if (!window.confirm("Reset all demo data on this device?")) return; await clearAll(); setBooks(sampleState()); setDone(true); }}>Reset all demo data</button>{done && <span role="status" className="text-sm">All demo data reset.</span>}</div>
   </div>;
