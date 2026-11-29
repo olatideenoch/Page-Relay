@@ -1,5 +1,5 @@
 # PageRelay
-*Find it. Get it. Understand it. Pass it on.* The name is a proposal: change `APP_NAME` in `src/lib/constants.ts`.
+*Find it. Get it. Understand it. Pass it on.* 
 
 ## Problem and intention
 Educational resources are underused, many learners lack quality learning materials, and there is a sustainability-literacy gap. PageRelay is a hackathon prototype for **UN SDG 12 (Responsible Consumption and Production), Education track**. The intention is to help existing textbooks serve more learners: check what exists, match copies, give teachers AI-drafted help they must approve, and let learners use only approved help. **No measured impact, savings or learning improvement is claimed.** It does not address out-of-school or dropout numbers.
@@ -69,8 +69,6 @@ Run and passing: TypeScript typecheck, production build, 145 automated tests (al
 - Edition Bridge compares headings only and must not be used for patient care, drug doses or treatment decisions.
 - Bookshop Desk records status only; no payment is processed or verified.
 
-## AI tools used to build this app
-Built with assistance from Claude (Anthropic). The team should review the code and text before submission.
 
 ## Source credits
 - External link in Commons: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface. A link only. No OpenStax content is copied, no partnership is implied, and its licence still needs a human check (it stays unpublished until a team member records the licence and date).
