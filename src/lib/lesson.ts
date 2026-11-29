@@ -36,7 +36,7 @@ export function editItem(l: Lesson, id: string, fields: Record<string, string>):
 }
 /** New page text invalidates every approval, re-checks sources and unpublishes. */
 export function changePage(l: Lesson, page: string): Lesson {
-  return { page, published: false, items: l.items.map(i => ({ ...i, status: "draft", sourceFound: sourceFound(page, i.sourceQuote) })) };
+  return { ...l, page, published: false, items: l.items.map(i => ({ ...i, status: "draft", sourceFound: sourceFound(page, i.sourceQuote) })) };
 }
 export const canPublish = (l: Lesson) => approvedItems(l.items).length > 0;
 export const publish = (l: Lesson): Lesson => (canPublish(l) ? { ...l, published: true } : l);

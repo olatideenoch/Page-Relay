@@ -1,5 +1,5 @@
 # PageRelay
-*Find it. Get it. Understand it. Pass it on.*
+*Find it. Get it. Understand it. Pass it on.* The name is a proposal: change `APP_NAME` in `src/lib/constants.ts`.
 
 ## Problem and intention
 Educational resources are underused, many learners lack quality learning materials, and there is a sustainability-literacy gap. PageRelay is a hackathon prototype for **UN SDG 12 (Responsible Consumption and Production), Education track**. The intention is to help existing textbooks serve more learners: check what exists, match copies, give teachers AI-drafted help they must approve, and let learners use only approved help. **No measured impact, savings or learning improvement is claimed.** It does not address out-of-school or dropout numbers.
@@ -13,7 +13,7 @@ Teaching Guide, Reading Buddy, Book Manager, Book Commons (plus four more demo s
 ```
 npm install
 npm run dev        # mock AI, no key needed
-npm test           # 92 tests at the last full run, plus the Stage 1 function tests (re-run to get the new total)
+npm test           # 145 tests (logic + a render check of every route)
 npm run build      # typecheck + production bundle
 ```
 
@@ -27,31 +27,50 @@ Then try **Demo screens** (Commons, Pass-It-On, Edition Bridge, Notices; Booksho
 |---|---|
 | Teaching Guide logic: source check, approve/edit/reject, publish, classroom view | LIVE (works in app) |
 | AI drafts | **MOCK by default**: pre-generated fixtures for the built-in sample passage only, with a large "PRE-GENERATED SAMPLE: not live AI" badge. Other text: "Live AI is not set up." |
-| Live AI (Netlify Function `/api/ai`, Anthropic Messages API) | **Hardened and tested with a mocked AI; never run against the real API** (no key yet). Off unless server env vars are set |
+| Live AI (Express server, Anthropic Messages API) | **Written and tested with a fake provider only; never run against the real API.** Off unless server env vars are set |
+| Evidence View (`/evidence`) | LIVE (values copied from the organiser files) |
 | Reading Buddy | LIVE (published, approved items only; no AI; device-only saved words and help flags) |
 | Book Manager: Leak Map, access matching, loans, support request, Buy-Check Brief | LIVE on sample data |
 | Commons, Pass-It-On, Edition Bridge, Distribution Notices, Bookshop Desk | DEMO: fictional records |
 | Role switcher, guided demo | DEMO |
 | Page photo input, real accounts, real database, payments, messaging | LATER (not built) |
 
-## Deployment (Netlify)
-1. Put the project in a Git repository (`.env` is git-ignored; never commit keys).
-2. In Netlify: New site from Git. Build command `npm run build`, publish directory `dist` (already in `netlify.toml`). The function is `netlify/functions/ai.mts`, served at `/api/ai`.
-3. **To keep live AI OFF (recommended for the public site):** leave `AI_API_KEY`, `AI_MODEL` and `DEMO_PASSCODE` unset. The function then answers 503 and the app shows the failure; it never silently falls back to the mock.
-4. To enable live AI for a demo: set `AI_PROVIDER=anthropic`, `AI_API_KEY`, `AI_MODEL` and `DEMO_PASSCODE` in Netlify's environment settings (server-side only, never a `VITE_` name). `DEMO_PASSCODE` must be a long random value of **at least 16 characters** (the function refuses a shorter one). First read Anthropic's current API documentation and usage policy, including its rules for services used by minors. Choose the model name from the current docs. Share the passcode only with the team. Ask the team lead to set a **spending limit** with the AI provider if one is offered: the rate limit below is not a spending cap.
-5. **Rate limit (platform):** the function's exported `config` in `netlify/functions/ai.mts` sets 6 requests per 60 seconds per IP and domain. It runs before the function, so wrong passcode guesses are counted. Netlify says enforcement can start up to 10 seconds late, so this is **not complete protection**. It must be checked on a **deploy preview** (the deploy log should accept the rule, and repeated wrong passcodes should end in 429). A local run does not enforce it.
-6. Local live test: copy `.env.example` to `.env`, fill it, run `npm run dev:live`.
-The Google Gemini API is deliberately **not** used.
+## Run locally
+```
+npm install
+npm run dev           # frontend at http://localhost:5173 (proxies /api to the server)
+npm run dev:server    # second terminal: Express on http://localhost:8787 (reads .env in development only)
+npm test              # all tests (no paid API is ever called)
+npm run build && npm start   # production: one Node server serves the built app and /api
+```
+Node: tested on **Node 22**. Node's release schedule (checked 29 Nov 2026): Node 26 entered LTS in October 2026, Node 24 is in maintenance, Node 22 is maintenance until April 2027. Use a currently supported LTS; `engines` says `>=22`.
+
+## Server settings (environment variables, server-side only)
+`AI_PROVIDER` (`anthropic`), `AI_API_KEY`, `AI_MODEL` (a current model name from Anthropic's docs; never hardcoded), `DEMO_PASSCODE`. Optional: `PORT`, `TRUST_PROXY` (number of proxies in front; **1 on Render**), `RATE_MAX_PER_MIN` (20), `PASSCODE_FAIL_MAX` (5) and `PASSCODE_FAIL_WINDOW_MIN` (15), `AI_DAILY_CAP` (200), `AI_TIMEOUT_MS` (25000), `AI_MAX_TOKENS` (4096). See `.env.example`. Never use a `VITE_` prefix for these.
+If `AI_API_KEY`, `AI_MODEL` or `DEMO_PASSCODE` is missing, live AI is off: `/api/ai` answers 503 and the app shows the failure. It never falls back to the mock.
+**Limits are in memory:** they reset when the server restarts, and each server instance counts separately. Rate limiting runs before the passcode check; wrong passcodes lock an address out after 5 tries per 15 minutes; a whole-server daily cap limits accepted AI calls. `AI_MAX_TOKENS` was chosen without a live test on a long page: test one before relying on it. Before enabling live AI, read Anthropic's current Usage Policy and its rules for services used by minors. Page text is never logged.
+
+## Deployment (Express on one web service; not deployed yet)
+One Node web service serves the built `dist` folder, a fallback for React routes, and `/api`. Render is one option (check its current terms: free web services sleep after about 15 minutes without traffic and can take about a minute to wake). Settings: build `npm ci && npm run build`, start `npm start`, environment `NODE_ENV=production`, `TRUST_PROXY=1`, plus the variables above. **Do not deploy or spend money without team approval.** Keep live AI off on a public link unless `DEMO_PASSCODE` is set.
+
+## Evidence View data
+`npm run evidence` rebuilds `src/data/evidence.json` from the four organiser CSVs in `data/` (files ending `basic_edu_share.csv`, `gender_edu_gap.csv`, `learning_adjusted_years.csv`, `out_of_school_children.csv`). `data/` is git-ignored until we confirm we may publish the files. The deployed app uses only the JSON. **Ask the organisers before committing `src/data/evidence.json`.** It only copies and arranges values: no ranking, score, prediction, clustering or allocation.
+
+## Final bug check (what was and was not verified)
+Run and passing: TypeScript typecheck, production build, 145 automated tests (all 18 spec tests are covered by logic tests or by the Reading Buddy file check; the route render check confirms every page renders for the right role, shows the required labels, and shows a clear notice when a space is outside the role).
+**Not done (needs a person):** clicking through the app in a real browser; checking the layout at 360 px wide; a keyboard-only walk (labels, focus outline, skip link and button sizes are in place but unchecked by eye); running live AI against the real API; a real deployment. Please do these before submitting.
 
 ## Limitations
 - Source found does not mean the explanation is correct; teacher review is required.
 - Data is stored only in this browser (IndexedDB) and can be lost. No backup or sync.
-- Rate limit is Netlify's platform rule (6 requests per 60 s per IP): not complete protection, not a spending cap, and not enforced by a local run. Text limit 3,000 characters; request body limit 20 KB; output limit 4,096 tokens (not yet tested with a long page and a real key).
+- AI rate limit is in-memory per server instance (best effort). Text limit 3,000 characters.
 - Typed text only (no photo input). English only. Sample data only.
 - The Leak Map figures are fixed sample values.
 - Edition Bridge compares headings only and must not be used for patient care, drug doses or treatment decisions.
 - Bookshop Desk records status only; no payment is processed or verified.
 
+## AI tools used to build this app
+Built with assistance from Claude (Anthropic). The team should review the code and text before submission.
 
 ## Source credits
 - External link in Commons: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface. A link only. No OpenStax content is copied, no partnership is implied, and its licence still needs a human check (it stays unpublished until a team member records the licence and date).

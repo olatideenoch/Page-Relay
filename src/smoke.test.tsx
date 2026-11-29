@@ -11,7 +11,8 @@ describe("smoke: every route renders", () => {
     const h = page("/", "Visitor");
     for (const t of ["Teaching Guide", "Reading Buddy", "Book Manager", "Book Commons", "Start guided demo", "Demo role switcher: not real security", "SAMPLE DATA"]) expect(h).toContain(t);
   });
-  test("guided demo", () => expect(page("/demo", "Visitor")).toContain("5. A learner uses only the approved help"));
+  test("guided demo lists the five stops in the Part 5 order", () => { const h = page("/demo", "Visitor"); const at = ["1. What the supplied data shows", "2. A school sees who needs a book", "3. A teacher gets AI-drafted help", "4. A learner uses only the approved help", "5. Book Commons (brief)"].map(x => h.indexOf(x)); expect(at.every(x => x > -1)).toBe(true); expect([...at].sort((a, b) => a - b)).toEqual(at); });
+  test("progress bar shows only on a guided-demo screen", () => { expect(page("/evidence?tour=1", "Visitor")).toContain("step 1 of 5"); expect(page("/evidence", "Visitor")).not.toContain("Guided demo, step"); expect(page("/books?tour=3", "School staff")).not.toContain("Guided demo, step"); });
   test("teaching guide (Teacher)", () => expect(page("/guide", "Teacher")).toContain("I have the right to use this text"));
   test("reading buddy (Learner)", () => expect(page("/reader", "Learner")).toContain("Reading Buddy"));
   test("book manager renders without throwing (lazy)", () => expect(() => page("/books", "School staff")).not.toThrow());

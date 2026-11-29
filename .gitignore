@@ -3,3 +3,5 @@ dist
 .env
 .env.*
 !.env.example
+# Organiser CSVs: ignored until we confirm we may publish them. src/data/evidence.json is generated from them (npm run evidence).
+data/

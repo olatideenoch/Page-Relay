@@ -16,8 +16,7 @@ export const MockProvider: AIProvider = {
   },
 };
 
-/** Calls our server. The server validates the AI reply and assigns the item ids; we still re-validate it here.
- *  Failures are shown accurately; never silently falls back to the mock. */
+/** Calls our server. Failures are shown accurately; never silently falls back to the mock. */
 export const LiveProvider: AIProvider = {
   name: "live",
   async generate({ page, missedWords, passcode }) {
@@ -25,12 +24,14 @@ export const LiveProvider: AIProvider = {
     let r: Response;
     try { r = await fetch("/api/ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ page, missedWords, passcode }) }); }
     catch { return { ok: false, error: "Could not reach live AI. Check the connection and the deployment, then try again." }; }
-    // The platform rate limit answers 429 before the function runs, so the body is not our JSON.
-    if (r.status === 429) return { ok: false, error: "Too many requests. Wait a minute and try again." };
-    let d: { output?: unknown; error?: unknown };
+    let d: { raw?: unknown; error?: unknown };
     try { d = await r.json(); } catch { return { ok: false, error: r.ok ? "Live AI returned an unreadable response. Try again." : `Live AI failed (${r.status}).` }; }
     if (!r.ok) return { ok: false, error: typeof d?.error === "string" ? d.error : `Live AI failed (${r.status}).` };
-    const parsed = AIOutputSchema.safeParse(d?.output);
+    if (typeof d?.raw !== "string") return { ok: false, error: "Live AI returned an unreadable response. Try again." };
+    let json: unknown;
+    try { json = JSON.parse(d.raw.replace(/```json|```/g, "").trim()); }
+    catch { return { ok: false, error: "Live AI returned an incomplete or badly formed reply (it may have been cut off). Try again." }; }
+    const parsed = AIOutputSchema.safeParse(json);
     if (!parsed.success) return { ok: false, error: "Live AI returned output in the wrong format. Try again." };
     return { ok: true, output: parsed.data, label: "LIVE AI DRAFT" };
   },

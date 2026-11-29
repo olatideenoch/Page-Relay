@@ -13,4 +13,6 @@ export type AIOutput = z.infer<typeof AIOutputSchema>;
 export type Kind = "mainIdea" | "term" | "simpleExplanation" | "question" | "activity" | "challenge" | "greenLink";
 export type Status = "draft" | "approved" | "rejected";
 export type LessonItem = { id: string; kind: Kind; fields: Record<string, string>; sourceQuote: string; sourceFound: boolean; status: Status; isTest?: boolean; edited?: boolean };
-export type Lesson = { page: string; items: LessonItem[]; published: boolean };
+/** origin: where the current draft came from ("sample" = pre-generated fixture, "live" = live AI). Missing in lessons saved before Part 4B. */
+export type Origin = "sample" | "live";
+export type Lesson = { page: string; items: LessonItem[]; published: boolean; origin?: Origin };

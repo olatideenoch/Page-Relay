@@ -5,7 +5,7 @@ export const ALL_TABS = ["Commons", "Pass-It-On", "Edition Bridge", "Notices", "
 export type DemoTab = (typeof ALL_TABS)[number];
 const ALL: Role[] = [...ROLES];
 const ACCESS: Record<string, Role[]> = {
-  "/": ALL, "/demo": ALL, "/demos": ALL,
+  "/": ALL, "/demo": ALL, "/demos": ALL, "/evidence": ALL,
   "/guide": ["Teacher"], "/reader": ["Learner", "Teacher"], "/books": ["School staff"],
 };
 export const canSee = (role: Role, path: string) => (ACCESS[path] ?? []).includes(role);

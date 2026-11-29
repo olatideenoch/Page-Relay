@@ -1,3 +1,36 @@
+@import "@fontsource/literata/latin-400.css";
+@import "@fontsource/literata/latin-700.css";
+@import "@fontsource/atkinson-hyperlegible/latin-400.css";
+@import "@fontsource/atkinson-hyperlegible/latin-700.css";
 @import "tailwindcss";
-:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+
+/* Colour tokens (contrast checked: every text pairing is at least 5:1 on page or white; the ruled-line colour is for quiet dividers only, never for control borders). */
+@theme {
+  --color-ink: #172033;
+  --color-book: #1F4E8C;
+  --color-page: #F7F9FC;
+  --color-rule: #C9D7EA;
+  --color-approved: #1E6B45;
+  --color-warn: #8A5A0A;
+  --color-problem: #B3261E;
+  --color-warn-tint: #FBF3E0;
+  --color-ok-tint: #E6F3EC;
+  --color-problem-tint: #FBE9E7;
+  --color-book-tint: #E8EFF9;
+  --font-sans: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Literata", Georgia, "Times New Roman", serif;
+}
+@layer base {
+html { background: var(--color-page); }
+body { font-family: var(--font-sans); color: var(--color-ink); background: var(--color-page); text-align: left; }
+h1, h2, h3 { font-family: var(--font-serif); }
+:focus-visible { outline: 3px solid var(--color-book); outline-offset: 2px; }
 button, select, input, textarea { font: inherit; }
+button { min-height: 44px; }
+select { min-height: 44px; }
+button:not(:disabled) { cursor: pointer; }
+}
+/* Seat fill: a short change after a handover. Nothing moves for people who ask for reduced motion. */
+.seat { transition: none; }
+@media (prefers-reduced-motion: no-preference) { .seat { transition: background-color 250ms ease, transform 250ms ease; } .seat[data-state="filled"] { animation: seat-fill 300ms ease-out; } }
+@keyframes seat-fill { from { transform: scale(0.85); } to { transform: scale(1); } }

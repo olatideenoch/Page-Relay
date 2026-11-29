@@ -4,8 +4,10 @@ export type Source = "school" | "donation" | "unknown";
 export type Condition = "good" | "usable" | "damaged" | "missing";
 export type Copy = { code: string; titleId: string; supplySource: Source; condition: Condition; status: "available" | "reserved" | "loaned" | "unavailable"; returned?: boolean };
 export type Learner = { code: string; titleId: string; source: "own" | "sibling" | "needs"; siblingConfirmed: boolean };
-export type LoanStatus = "reserved" | "approved" | "handed" | "returned";
-export type Loan = { id: string; copyCode: string; learnerCode: string; status: LoanStatus; reason?: string };
+/** "cancelled": a reservation ended because its copy became damaged or missing. "withdrawn": a handed-over copy became damaged or missing, so it no longer counts for access. Both keep the loan history. */
+export type LoanStatus = "reserved" | "approved" | "handed" | "returned" | "cancelled" | "withdrawn";
+/** reason = why staff changed the match. endReason = why a loan ended early (shown on screen). lentAgain = the copy had already been returned once when this loan was made. */
+export type Loan = { id: string; copyCode: string; learnerCode: string; status: LoanStatus; reason?: string; endReason?: string; lentAgain?: boolean };
 export type Offer = { id: string; titleId: string; pledged: number; accepted: number };
 export type BooksState = { titles: Title[]; copies: Copy[]; learners: Learner[]; loans: Loan[]; offers: Offer[]; loanSeq?: number };
 export type Result = { ok: true; state: BooksState } | { ok: false; error: string };
@@ -62,7 +64,7 @@ export function reserve(s: BooksState, copyCode: string, learnerCode: string, re
   if (!isMatchable(c)) return fail(`Copy ${c.code} cannot be matched (${c.status === "available" ? "condition " + c.condition : c.status}).`);
   if (hasAccess(s, l)) return fail(`${l.code} already has confirmed access.`);
   if (activeLoan(s, l.code)) return fail(`${l.code} already has a reserved copy.`);
-  const seq = nextSeq(s); const loan: Loan = { id: `loan-${seq}`, copyCode, learnerCode, status: "reserved", reason };
+  const seq = nextSeq(s); const loan: Loan = { id: `loan-${seq}`, copyCode, learnerCode, status: "reserved", reason, lentAgain: c.returned === true };
   return ok(setCopy({ ...s, loanSeq: seq, loans: [...s.loans, loan] }, copyCode, { status: "reserved" }));
 }
 export function suggestAndReserve(s: BooksState, titleId: string): Result {
@@ -89,6 +91,38 @@ export function returnLoan(s: BooksState, id: string): Result {
   const l = s.loans.find(x => x.id === id); if (l?.status !== "handed") return fail("Only a handed-over loan can be returned.");
   return ok(setCopy(setLoan(s, id, { status: "returned" }), l.copyCode, { status: "available", returned: true }));
 }
+// ---- Part 4A: editable school inventory ----
+export const CONDITIONS: Condition[] = ["good", "usable", "damaged", "missing"];
+const isBad = (c: Condition) => c === "damaged" || c === "missing";
+/** Adds a school copy with a new, never-reused code (S-03, S-04, ...). Damaged or missing copies are unavailable and cannot match. */
+export function addSchoolCopy(s: BooksState, titleId: string, condition: Condition = "good"): Result {
+  if (!s.titles.some(t => t.id === titleId)) return fail("Title not found.");
+  if (!CONDITIONS.includes(condition)) return fail("Condition must be good, usable, damaged or missing.");
+  const n = Math.max(0, ...s.copies.map(c => Number(/^S-(\d+)$/.exec(c.code)?.[1] ?? 0))) + 1;
+  const copy: Copy = { code: `S-${String(n).padStart(2, "0")}`, titleId, supplySource: "school", condition, status: isBad(condition) ? "unavailable" : "available" };
+  return ok({ ...s, copies: [...s.copies, copy] });
+}
+/** Changes a copy's condition. Damaged or missing: a reservation or approval is cancelled and a handed-over loan is withdrawn (so access stops counting it), each with a visible reason; the loan history is kept. Back to good or usable: an unavailable copy is available again. */
+export function setCondition(s: BooksState, code: string, condition: Condition): Result {
+  const c = s.copies.find(x => x.code === code); if (!c) return fail("Copy not found.");
+  if (!CONDITIONS.includes(condition)) return fail("Condition must be good, usable, damaged or missing.");
+  if (!isBad(condition)) return ok(setCopy(s, code, { condition, status: c.status === "unavailable" ? "available" : c.status }));
+  const why = `Copy ${code} became ${condition}`;
+  const loans = s.loans.map(l => {
+    if (l.copyCode !== code) return l;
+    if (l.status === "reserved" || l.status === "approved") return { ...l, status: "cancelled" as const, endReason: `${why}, so the reservation was cancelled.` };
+    if (l.status === "handed") return { ...l, status: "withdrawn" as const, endReason: `${why}, so it no longer counts as access.` };
+    return l;
+  });
+  return ok(setCopy({ ...s, loans }, code, { condition, status: "unavailable" }));
+}
+/** Counts by status and by condition for one title's copies. */
+export function inventoryCounts(s: BooksState, titleId: string) {
+  const cs = s.copies.filter(c => c.titleId === titleId);
+  const byCondition = { good: 0, usable: 0, damaged: 0, missing: 0 } as Record<Condition, number>; cs.forEach(c => (byCondition[c.condition] += 1));
+  return { total: cs.length, available: cs.filter(c => c.status === "available").length, reserved: cs.filter(c => c.status === "reserved").length, handedOver: cs.filter(c => c.status === "loaned").length, unavailable: cs.filter(c => c.status === "unavailable").length, byCondition };
+}
+
 /** A pledge is not stock. Only accepted quantity creates copies. */
 export function acceptOffer(s: BooksState, offerId: string, qty: number): Result {
   const o = s.offers.find(x => x.id === offerId); if (!o) return fail("Offer not found.");
@@ -119,4 +153,30 @@ export function repairBooksState(s: BooksState): BooksState {
   const seen = new Set<string>();
   const loans = s.loans.map(l => { if (!seen.has(l.id)) { seen.add(l.id); return l; } seq += 1; const id = `loan-${seq}`; seen.add(id); return { ...l, id }; });
   return { ...s, copies, loans, loanSeq: seq };
+}
+
+// ---- Part 5: derived views for the class grid and the borrowing slip (no new rules, only reads of existing state) ----
+export type Seat = { code: string; state: "filled" | "reserved" | "open"; label: string };
+/** One seat per learner who needs the title. Filled = confirmed access. Reserved (shown differently) does NOT count. Open = no confirmed access. Each seat has a text label so colour is never the only signal. */
+export function seatStates(s: BooksState, titleId: string): Seat[] {
+  return forTitle(s, titleId).map(l => hasAccess(s, l) ? { code: l.code, state: "filled" as const, label: `${l.code}: has a copy` } : activeLoan(s, l.code) ? { code: l.code, state: "reserved" as const, label: `${l.code}: copy reserved, not counted yet` } : { code: l.code, state: "open" as const, label: `${l.code}: needs a copy` });
+}
+export const SLIP_STEPS = ["Available", "Reserved", "Approved", "Handed over", "Returned"] as const;
+const LOAN_STEP: Partial<Record<LoanStatus, (typeof SLIP_STEPS)[number]>> = { reserved: "Reserved", approved: "Approved", handed: "Handed over", returned: "Returned" };
+/** Where a copy is on its borrowing slip: its latest loan decides. A damaged or missing copy is shown as Unavailable. */
+export function slipFor(s: BooksState, code: string) {
+  const c = s.copies.find(x => x.code === code)!; const last = [...s.loans].reverse().find(l => l.copyCode === code);
+  const current = c.status === "unavailable" ? "Unavailable" : last ? (LOAN_STEP[last.status] ?? "Available") : "Available";
+  return { code: c.code, source: c.supplySource, condition: c.condition, returned: !!c.returned, learner: last && LOAN_STEP[last.status] ? last.learnerCode : undefined, current, steps: [...SLIP_STEPS] as string[] };
+}
+/** The one thing staff should do next. */
+export function nextAction(s: BooksState, titleId: string): { kind: "reserve" | "approve" | "handover" | "stock" | "done"; text: string } {
+  const sugg = suggest(s, titleId).length; const mine = s.loans.filter(l => s.copies.find(c => c.code === l.copyCode)?.titleId === titleId);
+  const approved = mine.filter(l => l.status === "approved").length, reserved = mine.filter(l => l.status === "reserved").length;
+  if (sugg > 0) return { kind: "reserve", text: `Suggest matches: ${sugg} available ${sugg === 1 ? "copy fits" : "copies fit"} learners who need one.` };
+  if (reserved > 0) return { kind: "approve", text: `Approve ${reserved} reserved ${reserved === 1 ? "loan" : "loans"}.` };
+  if (approved > 0) return { kind: "handover", text: `Confirm handover for ${approved} approved ${approved === 1 ? "loan" : "loans"} once the book is in the learner's hands.` };
+  const open = openNeeds(s, titleId).length;
+  if (open > 0) return { kind: "stock", text: `${open} ${open === 1 ? "learner still needs" : "learners still need"} a copy and no suitable copy is free. Add a school copy, accept a pledge, or open the Buy-Check Brief.` };
+  return { kind: "done", text: "Everyone has confirmed access to a suitable copy." };
 }
