@@ -14,7 +14,7 @@ Teaching Guide, Reading Buddy, Book Manager, Book Commons (plus four more demo s
 npm install
 npm run dev        # mock AI, no key needed
 npm test           # logic and route checks (organiser-data checks need the generated dataset)
-npm run build      # typecheck + production bundle
+npm run build      
 ```
 
 ## Quick tour (about 5 minutes)
