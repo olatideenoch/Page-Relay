@@ -1,130 +1,207 @@
 # PageRelay
 
-_Find it. Get it. Understand it. Pass it on._
+**Find it. Get it. Understand it. Pass it on.**
 
-## Problem and intention
+A hackathon prototype by **Team Nexa** for the **10Alytics Global Hackathon 2026**: Education track, **UN Sustainable Development Goal 12 (Responsible Consumption and Production)**.
 
-Educational resources are underused, many learners lack quality learning materials, and there is a sustainability-literacy gap. PageRelay is a hackathon prototype for **UN SDG 12 (Responsible Consumption and Production), Education track**. The intention is to help existing textbooks serve more learners: check what exists, match copies, give teachers AI-drafted help they must approve, and let learners use only approved help. **No measured impact, savings or learning improvement is claimed.** It does not address out-of-school or dropout numbers.
+**Live demo:** https://page-relay.netlify.app · **Code:** https://github.com/olatideenoch/Page-Relay
 
-**Adults only. Not approved for use by real children. All records are fictional sample data. Do not enter real personal information.**
+> **Prototype notice:** for adults only and not approved for use by real children. All school, learner and book records are fictional sample data. Do not enter real personal information.
 
-## The four spaces (plus Evidence View & demo screens)
+## Team Nexa
 
-- **Teaching Guide (`/guide`):** Turn a permitted page into a draft lesson. Teachers check source-quote highlights in the page, approve/edit/reject each item, export AI test-run logs, and publish approved items.
-- **Reading Buddy (`/reader`):** Learners see only published, teacher-approved help whose source quotes were verified. No AI calls and no chat box; learners can save words or flag `"I need help with this"` locally on the device.
-- **Book Manager (`/books`):** Five views for school staff—**Access** (30-seat class grid, Access Rate, copy matching, borrowing slips, handovers/returns, sibling confirmation), **Inventory** (editable school stock, copy condition updates, pledge acceptance), **Leak Map** (fixed 120-book sample and Useful Book Rate), **Results** (recorded handovers, open gap, lent-again copies, and current-draft AI review counts), and **Buy-Check Brief** (printable brief and support request).
-- **Book Commons (`/demos?tab=Commons`):** A demo shelf of licence-checked resources with staff moderation controls, alongside four additional demo screens (**Pass-It-On**, **Edition Bridge**, **Notices**, and **Bookshop Desk**).
-- **Evidence View (`/evidence`):** Displays organiser-supplied global and country education figures (with Nigeria first) to show why national averages cannot replace local school book counts.
+| Name | Role |
+|---|---|
+| Olatide Enoch | Team Lead |
+| Abdullah Damilola Abdurahmon | Backend Developer |
+| Gabriel Ojodale Samuel | Data Analyst |
 
-A **Demo role switcher** (`Teacher`, `Learner`, `School staff`, `Bookshop`, `Visitor`) changes what the demo shows. **It is not security**: all data sits in the same browser.
+## The problem
 
-## Setup, tests, build
+A school may hold suitable books while some learners still cannot use one when they need it. Owning, storing or donating a book does not mean it reaches a learner or gets used.
+
+PageRelay is designed to help existing textbooks serve more learners: check what is already available, match suitable copies to the learners who need them, help teachers prepare support they have checked, and keep useful resources in circulation.
+
+## The four spaces
+
+| Space | What it does |
+|---|---|
+| **Book Manager** | Shows who has a usable book, matches existing copies to open needs, and records handovers |
+| **Teaching Guide** | Drafts help for a textbook page. The teacher approves, edits or rejects each item before publishing |
+| **Reading Buddy** | Shows learners only the help their teacher has approved and published |
+| **Book Commons** | A demo community space for licence-checked resources and book sharing |
+
+**Evidence View** (`/evidence`) is a supporting page that shows national education figures. It is not a fifth space.
+
+## Try it in about 5 minutes
+
+Open the home page, click **Start guided demo** and follow the five steps. Each step switches to the right demo role.
+
+1. **Evidence View:** see what national figures can and cannot tell us.
+2. **Book Manager:** the sample class starts at an **Access Rate of 83.3% (25 of 30)**. Click **Suggest matches and reserve**; the rate does not change. Approve each loan and confirm each handover. After four handovers it is **96.7% (29 of 30)**, and one need stays open.
+3. **Teaching Guide:** click **Load sample passage**, tick the rights box and click **Generate draft**. This is a saved sample, labelled *pre-generated, not live AI*. Approve some items (the planted Test item cannot be approved), then click **Publish lesson**.
+4. **Reading Buddy:** only the approved, published items appear.
+5. **Book Commons:** browse the demo shelf of resources.
+
+The invented class has 30 learners: 20 own a copy, 5 share with a sibling (confirmed for class and homework) and 5 need one. **These figures illustrate how the app works. They are not results from a real school.**
+
+More demo screens: Pass-It-On, Edition Bridge, Distribution Notices and Bookshop Desk (shown to the Bookshop role). **Reset all demo data** is on the home page.
+
+The **Demo role switcher** only changes what the demo shows. It is not security.
+
+## What works today
+
+| Part | Status |
+|---|---|
+| Book Manager: inventory, access matching, loans, support request, Buy-Check Brief | **Working** on sample data |
+| Book Manager: Leak Map | **Working display** of a separate, fixed sample of 120 book types. Inventory edits do not change it |
+| Teaching Guide: quote check, approve, edit, reject, publish, classroom view | **Working** |
+| Reading Buddy: approved items, saved words, help flags | **Working**, stored on the device. It uses no AI |
+| AI drafts, default mode | **Saved sample** for the built-in passage only. No live AI is used |
+| AI drafts, live mode on the Netlify deployment | **Not working yet.** The function and the app expect different reply formats, so a successful AI reply is rejected. It has not been run with a real API key |
+| Evidence View | **Working**, using a data snapshot built from the organiser files |
+| Book Commons, Pass-It-On, Edition Bridge, Distribution Notices, Bookshop Desk | **Demo** with fictional records. Pass-It-On offers are not linked to Book Manager inventory |
+| Accounts, shared database, verified givers, alumni recommendations and mentoring, file sharing, page photo input, messaging, payments | **Planned.** Not built |
+
+The quote check confirms that an item's quoted text appears on the page. It **does not** confirm that the explanation is correct, so teacher review is required.
+
+## What the data shows
+
+From the files supplied by the hackathon organisers:
+
+- The share of the world population with basic education rose from **17.2% in 1820 to 87% in 2020**.
+- Learning-adjusted years of schooling average **10.8 in high-income countries** and **4.3 in low-income countries**. Nigeria's figure is **5.0 (2020)**.
+- In 2018, the secondary education figures for Sub-Saharan Africa were **34.0% (female) and 37.2% (male)**, compared with about **66.3%** for both worldwide.
+- About **257 million** children, adolescents and youth of primary and secondary school age were out of school worldwide in **2019**.
+
+**Limits:** the files do not name their original publisher. We found no measure of textbook access or use in them, so they cannot show which school needs which book, or show that PageRelay improves learning. PageRelay does not claim to reduce out-of-school or dropout numbers. The out-of-school figure comes from our analysis of the files and is not part of the app's data snapshot. If you total that dataset, use only the `World` row: adding every row counts the same people more than once.
+
+## SDG 12: intended contribution
+
+These are goals for a future pilot. **No impact has been measured.**
+
+| Target | How PageRelay aims to contribute |
+|---|---|
+| 12.2 Efficient use of resources | Get more use from books that already exist |
+| 12.5 Reduce waste through prevention and reuse | Support lending, return and reuse |
+| 12.7 Sustainable public procurement | Check existing stock before buying. This applies where public bodies buy books |
+| 12.8 Awareness for sustainable development | Add an optional, teacher-approved sustainability link where the page supports one |
+
+A pilot could measure the access rate before and after, the number of confirmed handovers, the books returned and lent again, and the purchases reviewed against existing stock.
+
+## Technology
+
+- **App:** React 18, TypeScript, Vite 5, Tailwind CSS 4, React Router
+- **Storage:** IndexedDB through Dexie. Records stay in one browser
+- **Validation and charts:** Zod, Recharts
+- **Deployment:** Netlify static site with one Netlify Function (`/api/ai`)
+- **Local server:** Express 5, an alternative to the function
+- **AI format:** Anthropic Messages API
+- **Tests:** Vitest
+
+| Folder | Contents |
+|---|---|
+| `src/` | The React app and its logic |
+| `netlify/functions/`, `netlify/ai-core/` | The live AI function used on Netlify |
+| `server/` | The Express server for local or self-hosted use |
+| `scripts/` | The Evidence View data builder |
+| `docs/` | Project details document |
+
+## Run it locally
+
+Requires Node.js 22 or later. Use a version that is still supported.
 
 ```bash
 npm install
-npm run dev        # mock AI, no key needed (http://localhost:5173)
-npm test           # 229 automated tests across 18 test files (no paid API called)
-npm run build      # TypeScript typecheck (app + netlify/) + production bundle
+npm run dev          # app at http://localhost:5173, sample mode, no API key needed
+npm test             # automated tests, no paid API calls
+npm run build        # type check and production build
 ```
 
-## Quick tour (about 5 minutes)
+To use the Express server during development, run `npm run dev:server` in a second terminal. It runs at `http://localhost:8787`, and the Vite app sends `/api` requests to it.
 
-Open the home page (`/`), click **Start guided demo** (`/demo`), and follow the five stops using the top progress bar (**Back** and **Next** switch roles automatically):
+To serve the built app from Express, run `npm run build` and then `npm start`.
 
-1. **Evidence View (`/evidence`):** Inspect global access vs. learning-adjusted years and open the **Nigeria** card (`77%` formal education in 2020, `5.0` LAYS in 2020, `58.1% / 69.9%` primary enrolment in 2010, and `"No data"` / `"Not in these files"` markers).
-2. **Book Manager (`/books`):** Access Rate starts at `83.3%` (`25/30`). Click **Suggest matches and reserve**, then **Approve loan** and **Confirm handover** on each loan—Access Rate rises to `96.7%` (`29/30`) only after confirmed handovers.
-3. **Teaching Guide (`/guide`):** Click **Load sample passage**, tick **I have the right to use this text**, and click **Generate draft** (`PRE-GENERATED SAMPLE: not live AI` in mock mode).
-4. **Approve and publish:** Approve valid items (the Test item with a false quote is blocked from approval), inspect source highlights in the page, and click **Publish lesson**.
-5. **Reading Buddy (`/reader`):** Shows only approved, published items; tap a highlighted word or reveal a suggested answer.
+## Live AI settings
 
-Explore **Demo screens** (`/demos`: Commons, Pass-It-On, Edition Bridge, Notices; Bookshop Desk in the `Bookshop` role) or click **Reset all demo data** on the home page.
+Sample mode needs no settings. Keep API keys on the server: never commit them, and never use a `VITE_` prefix for them. For local Express development, put the settings in a `.env` file in the project root (Git ignores it). On Netlify, add them as environment variables and redeploy.
 
-## What is LIVE, MOCK, DEMO, LATER
+| Variable | Purpose |
+|---|---|
+| `AI_PROVIDER` | `anthropic` (the default and only supported value) |
+| `AI_API_KEY` | Your API key |
+| `AI_MODEL` | A current model name from the provider's documentation |
+| `DEMO_PASSCODE` | Passcode required for live AI. **At least 16 characters on Netlify.** Use a long random value |
 
-| Part                                                                                              | State                                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Teaching Guide logic: source-quote matching, approve/edit/reject, classroom view, JSON run export | LIVE (works in browser)                                                                                                                                                  |
-| AI drafts (default)                                                                               | **MOCK by default**: pre-generated fixtures for the built-in sample passage only, labelled `"PRE-GENERATED SAMPLE: not live AI"`. Other text: `"Live AI is not set up."` |
-| Live AI (`netlify/functions/ai.mts`, Anthropic Messages API)                                      | **Written and tested with mocked providers only; not yet run against the real API.** Off unless server env vars and a $\ge 16$-character passcode are set                |
-| Evidence View (`/evidence`)                                                                       | Renders charts and 209 country cards when `src/data/evidence.json` is present; otherwise explains that figures are unavailable                                           |
-| Reading Buddy (`/reader`)                                                                         | LIVE (published, approved items only; no AI calls; device-only saved words and help flags)                                                                               |
-| Book Manager: Access, Inventory, Results, Buy-Check Brief                                         | LIVE on sample data in IndexedDB (Leak Map uses a fixed 120-book sample)                                                                                                 |
-| Commons, Pass-It-On, Edition Bridge, Notices, Bookshop Desk                                       | DEMO: fictional records                                                                                                                                                  |
-| Role switcher, 5-stop guided demo                                                                 | DEMO                                                                                                                                                                     |
-| Page photo/OCR input, real accounts, cloud database, payments, messaging                          | LATER (not built)                                                                                                                                                        |
+If a required setting is missing, live AI stays off and the app shows an error. It does not silently switch to the sample.
 
-## Run locally
+### Netlify function (deployed setup)
 
-```bash
-npm install
-npm run dev                  # frontend at http://localhost:5173 (mock mode, no key needed)
-npx netlify-cli dev          # test frontend + Netlify Function (/api/ai) locally with .env
-npm test                     # run all 229 unit, component, route, and handler tests
-npm run build                # typecheck + build dist/
-```
+- Rate limit: 6 requests per 60 seconds for each IP address and domain. Netlify says enforcement can start up to 10 seconds late, so this is not complete protection.
+- Page text up to 3,000 characters, up to 30 missed words, and a request size limit.
+- 45-second timeout for the AI request.
+- Replies are checked against a fixed format, cut-off replies are rejected, and the server assigns item IDs.
+- The Netlify function has **no daily usage cap** and **no wrong-passcode lockout**. Set a spending limit with your AI provider.
 
-_Note:_ A local Express fallback (`npm run dev:server` / `npm start`) remains in `server/`, while production deployment targets **Netlify Functions**.
+### Express server only
 
-Node: tested on **Node 22** (`engines` specifies `>=22`). Use a currently supported LTS release.
+These optional settings do **not** apply to Netlify (defaults in brackets): `PORT` (8787), `TRUST_PROXY` (0), `RATE_MAX_PER_MIN` (20), `PASSCODE_FAIL_MAX` (5), `PASSCODE_FAIL_WINDOW_MIN` (15), `AI_DAILY_CAP` (200), `AI_TIMEOUT_MS` (25000), `AI_MAX_TOKENS` (4096). Its limits are held in memory and reset when the server restarts.
 
-## Serverless function & environment variables (Netlify)
+The Express server has been tested with a fake AI provider only. When hosting it yourself, set `NODE_ENV=production` and set `TRUST_PROXY` to match the number of proxies in front of it.
 
-Live AI requests go to `POST /api/ai`, handled by `netlify/functions/ai.mts` and `netlify/ai-core/` (`handler.ts`, `anthropic.ts`, `input.ts`, `output.ts`, `prompt.ts`, `limits.ts`).
+## Deploy to Netlify
 
-Set these environment variables **server-side only** in Netlify (never use a `VITE_` prefix):
-
-- `AI_PROVIDER`: `anthropic`
-- `AI_API_KEY`: Anthropic API key
-- `AI_MODEL`: a current model ID from Anthropic's official documentation (never hardcoded)
-- `DEMO_PASSCODE`: random passcode of **at least 16 characters** (compared using `timingSafeEqual`; shorter passcodes return `503`)
-
-If `AI_API_KEY`, `AI_MODEL`, or `DEMO_PASSCODE` is missing (or `DEMO_PASSCODE` is under 16 characters), `/api/ai` returns `503` and the app displays the error without falling back to mock fixtures.
-
-### Protections and limits
-
-- **Platform rate limit:** `netlify/functions/ai.mts` exports `config.rateLimit` (`6` requests per `60 s` per IP and domain), enforced by Netlify before the function runs so wrong passcode guesses are counted.
-- **Payload & timeout limits:** `20 KB` max request body (`413`), `1–3,000` character page limit (`400`), `45 s` provider timeout (`504`), and `4,096` max output tokens.
-- **Output validation:** Strict JSON and Zod validation (`src/lib/schema.ts`); server assigns item IDs (`m1`, `t1..`, `q1..`) and ignores model-supplied IDs or `isTest` flags. Page text, keys, and passcodes are never logged.
-- **Secrets scan config:** `netlify.toml` sets `SECRETS_SCAN_OMIT_KEYS = "AI_PROVIDER,AI_TIMEOUT_MS,AI_MAX_TOKENS,PORT"` for non-secret settings while keeping credential scanning active.
-
-## Deployment (Netlify)
-
-`netlify.toml` builds `dist` with `npm run build` and routes SPA paths (`/* -> /index.html`, status `200`).
-
-1. Push your branch (such as `netlify`) to GitHub and trigger a **Deploy Preview** in Netlify before promoting to production.
-2. Verify on the preview URL that `POST /api/ai` returns JSON (`503` or `401`), not `index.html`, and that the 7th request within 60 seconds returns `429`.
-3. **Do not deploy live AI publicly or incur API spend without team lead approval**, a provider spending cap, and a $\ge 16$-character `DEMO_PASSCODE`.
+`netlify.toml` sets the build command (`npm run build`), the published folder (`dist`) and the page redirect for app routes. Connect the repository to Netlify to build it. The site works in sample mode without any AI settings.
 
 ## Evidence View data
 
-`npm run evidence` (`scripts/build-evidence.mjs`) generates `src/data/evidence.json` from the four organiser CSVs in `/data/` (files ending in `basic_edu_share.csv`, `gender_edu_gap.csv`, `learning_adjusted_years.csv`, and `out_of_school_children.csv`):
+The app reads `src/data/evidence.json`, which is included in this repository. To rebuild it, put the four organiser CSV files in `data/` (ignored by Git) and run:
 
-- **18** world formal-education data points (`1820–2020`), **5** LAYS groups (`2020`), **16** of **148** matched entity codes with $\ge 90\%$ formal-education share and $< 7$ LAYS (`2020`), **2018** secondary enrolment figures, and **209** country cards (with **Nigeria** first).
-- The generator only copies and arranges values: **no ranking, score, prediction, clustering, or allocation**.
-- Keep raw CSVs in `/data/` git-ignored. Confirm with the hackathon organisers before committing `src/data/evidence.json` to a public repository.
+```bash
+npm run evidence
+```
 
-## Verification status
+The file names must end with `basic_edu_share.csv`, `gender_edu_gap.csv`, `learning_adjusted_years.csv` and `out_of_school_children.csv`. The script copies and arranges values. It does not score, rank, predict or allocate anything.
 
-- **Automated checks (passing):** TypeScript typecheck (`tsc --noEmit`), production Vite bundle (`npm run build`), and **229 automated tests** (`npm test`) covering state logic, Dexie persistence, Evidence View calculations and rules, Netlify function limits/passcode/output validation, and SSR route smoke checks across every role.
-- **Manual checks still required before submission:**
-  1. Click through every screen in a real browser (including the 5-stop guided demo).
-  2. Check mobile layout at `360 px` width and perform a keyboard-only navigation pass.
-  3. Test live AI with a real Anthropic API key on a `3,000`-character page to confirm `MAX_OUTPUT_TOKENS` (`4096`) does not truncate output, and review Anthropic's current Usage Policy for minors.
-  4. Verify the OpenStax link licence and date before publishing it in Commons.
+The original publisher and the permission to republish these values still need to be confirmed with the organisers.
+
+## Privacy and safety
+
+- A live AI request sends the page text and the words marked as missed to the app's server, which passes them to the AI provider. The demo passcode goes to the app's server only.
+- The app adds no learner names or learner records to that request. Do not put personal information in the page text.
+- The app's code does not log page text, passcodes or API keys. Hosting and AI providers have their own data policies.
+- Use only text you have the right to use.
+- Before any use involving children, review the AI provider's current usage policy and the rules for services used by minors, along with consent and data protection requirements.
+
+## Testing
+
+Checked on **30 November 2026** at commit `445a5c2`, using Node 22:
+
+- **239 automated tests passed and 1 was skipped.**
+- The type check and production build succeeded.
+
+The AI tests use a fake provider. Passing tests do not show that live AI works: they do not currently catch the reply format mismatch described above. These checks also do not verify the deployed site, its rate limit, accessibility, or use on real devices.
 
 ## Limitations
 
-- Source quote found does not mean the explanation is correct; teacher review is required.
-- Data is stored locally in the browser (IndexedDB) and can be cleared; there is no cloud backup or multi-device sync.
-- Platform rate limiting (`6 req / 60 s`) is not a financial spending cap; set a billing limit with the AI provider.
-- Typed text only (no camera/OCR input yet). English only. Fictional sample records only.
-- Leak Map figures (`120` school-supplied books) are fixed sample values.
-- Edition Bridge compares chapter headings only and must not be used for patient care, drug doses, or treatment decisions.
-- Bookshop Desk records status only; no payment is processed or verified.
+- Records are stored only in the browser. There is no backup or sync.
+- English, typed text only, up to 3,000 characters for AI drafts.
+- A matching quote does not make an explanation correct.
+- Edition Bridge compares headings only. Do not use it for patient care, drug doses or treatment decisions.
+- Bookshop Desk records a status only. It does not process or verify payment.
+- The prototype has not been piloted in a school.
 
-## Source credits
+## Next steps
 
-- External link in Commons: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface (link only; no OpenStax content is copied, no partnership is implied, and its licence remains unpublished until verified by a team member).
-- Anthropic Messages API (live mode): see official Anthropic documentation.
-- Open-source libraries: React, Vite, Tailwind CSS, React Router, Dexie, Zod, Recharts, Vitest, each under its own licence.
-- All other names, records, and quotes are fictional.
+1. Fix the live AI reply format, add a test that covers the function and the app together, and test with a real key.
+2. Add accounts, a shared database and verified roles.
+3. Link Pass-It-On offers to Book Manager inventory.
+4. Test with teachers and run a small, approved school pilot.
+5. Build the planned Book Commons community features with moderation.
+
+## Credits
+
+- The Book Commons demo links to the [OpenStax *Anatomy and Physiology 2e* preface](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface). No OpenStax content is copied and no partnership is implied. Its licence still needs a human check.
+- Fonts: Literata and Atkinson Hyperlegible, packaged by Fontsource.
+- Built with open-source software including React, Vite, Tailwind CSS, React Router, Dexie, Zod, Recharts, Express and Vitest, each under its own licence.
+- Other names, records and quotes in the demo are fictional.
