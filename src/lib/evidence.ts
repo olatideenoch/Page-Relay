@@ -1,5 +1,3 @@
-import raw from "../data/evidence.json";
-
 export type Measure<T> = (T & { year: number }) | null;
 export type Country = { name: string; code: string; formal: Measure<{ value: number }>; lays: Measure<{ value: number }>; primary: Measure<{ female: number; male: number }>; secondary: Measure<{ female: number; male: number }>; outOfSchool: Measure<{ total: number }> };
 export type Evidence = {
@@ -7,7 +5,8 @@ export type Evidence = {
   beyondAccess: { matched: number; hits: number; names: string[]; shareCut: number; laysCut: number; year: number };
   secondary2018: { entity: string; female: number | null; male: number | null }[]; countries: Country[];
 };
-export const evidence = raw as Evidence;
+const snapshots: Partial<Record<string, Evidence>> = import.meta.glob<Evidence>("../data/evidence.json", { eager: true, import: "default" });
+export const evidence = snapshots["../data/evidence.json"] ?? null;
 
 export const NO_DATA = "No data";
 export const pct = (v: number) => (Number.isInteger(v) ? `${v}%` : `${v.toFixed(1)}%`);

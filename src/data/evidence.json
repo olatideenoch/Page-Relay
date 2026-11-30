@@ -1,0 +1,5121 @@
+{
+  "source": "Files supplied by the hackathon organisers",
+  "note": "Original publisher not stated in the files. Confirm it, and whether we may publish the files, with the organisers.",
+  "world": [
+    {
+      "year": 1820,
+      "value": 17.189274
+    },
+    {
+      "year": 1870,
+      "value": 23.9
+    },
+    {
+      "year": 1880,
+      "value": 26.7
+    },
+    {
+      "year": 1890,
+      "value": 29.6
+    },
+    {
+      "year": 1900,
+      "value": 33.2
+    },
+    {
+      "year": 1910,
+      "value": 35.6
+    },
+    {
+      "year": 1920,
+      "value": 38.6
+    },
+    {
+      "year": 1930,
+      "value": 40.9
+    },
+    {
+      "year": 1940,
+      "value": 45.9
+    },
+    {
+      "year": 1950,
+      "value": 49
+    },
+    {
+      "year": 1960,
+      "value": 53.7
+    },
+    {
+      "year": 1970,
+      "value": 60.9
+    },
+    {
+      "year": 1980,
+      "value": 63
+    },
+    {
+      "year": 1990,
+      "value": 71.1
+    },
+    {
+      "year": 2000,
+      "value": 81.5
+    },
+    {
+      "year": 2010,
+      "value": 78.5
+    },
+    {
+      "year": 2015,
+      "value": 86
+    },
+    {
+      "year": 2020,
+      "value": 87
+    }
+  ],
+  "laysGroups": [
+    {
+      "entity": "Low-income countries",
+      "value": 4.3092637
+    },
+    {
+      "entity": "High-income countries",
+      "value": 10.811929
+    },
+    {
+      "entity": "Africa",
+      "value": 5.12062
+    },
+    {
+      "entity": "Europe",
+      "value": 10.7801485
+    },
+    {
+      "entity": "Nigeria",
+      "value": 5.0383425
+    }
+  ],
+  "beyondAccess": {
+    "matched": 148,
+    "hits": 16,
+    "names": [
+      "Congo",
+      "Democratic Republic of Congo",
+      "Dominican Republic",
+      "Eswatini",
+      "Gabon",
+      "Guyana",
+      "Iraq",
+      "Lebanon",
+      "Lesotho",
+      "Myanmar",
+      "Namibia",
+      "Panama",
+      "Paraguay",
+      "South Africa",
+      "Tajikistan",
+      "Zambia"
+    ],
+    "shareCut": 90,
+    "laysCut": 7,
+    "year": 2020
+  },
+  "secondary2018": [
+    {
+      "entity": "Sub-Saharan Africa (WB)",
+      "female": 33.98075,
+      "male": 37.16512
+    },
+    {
+      "entity": "South Asia (WB)",
+      "female": 60.07847,
+      "male": 60.93505
+    },
+    {
+      "entity": "World",
+      "female": 66.26578,
+      "male": 66.2793
+    }
+  ],
+  "countries": [
+    {
+      "name": "Nigeria",
+      "code": "NGA",
+      "formal": {
+        "value": 77,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.0383425,
+        "year": 2020
+      },
+      "primary": {
+        "female": 58.10557,
+        "male": 69.94699,
+        "year": 2010
+      },
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Afghanistan",
+      "code": "AFG",
+      "formal": null,
+      "lays": {
+        "value": 5.0528383,
+        "year": 2020
+      },
+      "primary": {
+        "female": 13.69764,
+        "male": 38.79503,
+        "year": 1993
+      },
+      "secondary": {
+        "female": 36.69527,
+        "male": 62.88953,
+        "year": 2018
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Albania",
+      "code": "ALB",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.953018,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.70449,
+        "male": 90.33588,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 89.1819,
+        "male": 84.32964,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 31277,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Algeria",
+      "code": "DZA",
+      "formal": {
+        "value": 87,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.0915527,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.52681,
+        "male": 97.16469,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 51.31181,
+        "male": 54.49118,
+        "year": 1997
+      },
+      "outOfSchool": {
+        "total": 2494495,
+        "year": 1984
+      }
+    },
+    {
+      "name": "American Samoa",
+      "code": "ASM",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Angola",
+      "code": "AGO",
+      "formal": null,
+      "lays": {
+        "value": 4.2349777,
+        "year": 2020
+      },
+      "primary": {
+        "female": 67.27698,
+        "male": 88.90347,
+        "year": 2011
+      },
+      "secondary": {
+        "female": 10.07569,
+        "male": 12.52422,
+        "year": 2010
+      },
+      "outOfSchool": {
+        "total": 2400425,
+        "year": 2010
+      }
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "code": "ATG",
+      "formal": null,
+      "lays": {
+        "value": 8.444422,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.76904,
+        "male": 93.6328,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 89.72818,
+        "male": 87.87115,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 496,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Argentina",
+      "code": "ARG",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.41131,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.00714,
+        "male": 96.34115,
+        "year": 1991
+      },
+      "secondary": {
+        "female": 93.0542,
+        "male": 88.61459,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 238177,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Armenia",
+      "code": "ARM",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.994621,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.5458,
+        "male": 90.87785,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 88.05112,
+        "male": 87.45784,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 44799,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Aruba",
+      "code": "ABW",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 97.70515,
+        "male": 94.12297,
+        "year": 2009
+      },
+      "secondary": {
+        "female": 80.68243,
+        "male": 73.36425,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 955,
+        "year": 2009
+      }
+    },
+    {
+      "name": "Australia",
+      "code": "AUS",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.222505,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.74048,
+        "male": 96.04001,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 92.69355,
+        "male": 91.89515,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 85603,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Austria",
+      "code": "AUT",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.906205,
+        "year": 2020
+      },
+      "primary": {
+        "female": 89.691,
+        "male": 88.03688,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 87.11869,
+        "male": 86.88993,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 35063,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Azerbaijan",
+      "code": "AZE",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.281513,
+        "year": 2020
+      },
+      "primary": {
+        "female": 92.24746,
+        "male": 92.57672,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 88.15416,
+        "male": 88.86419,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 57966,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Bahamas",
+      "code": "BHS",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 75.13181,
+        "male": 73.3337,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 65.04684,
+        "male": 59.92424,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 20531,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Bahrain",
+      "code": "BHR",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.286839,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.85031,
+        "male": 97.56867,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 93.78209,
+        "male": 86.97008,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 11274,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BGD",
+      "formal": {
+        "value": 75,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.989421,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.66587,
+        "male": 91.5114,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 72.27917,
+        "male": 61.06971,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 10676675,
+        "year": 2010
+      }
+    },
+    {
+      "name": "Barbados",
+      "code": "BRB",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 95.73025,
+        "male": 97.62735,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 96.81848,
+        "male": 90.61275,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1155,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Belarus",
+      "code": "BLR",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.784273,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.80403,
+        "male": 95.04628,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 96.18075,
+        "male": 95.12669,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 12686,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Belgium",
+      "code": "BEL",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.183289,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.87476,
+        "male": 98.65984,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 95.08123,
+        "male": 94.81871,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 13833,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Belize",
+      "code": "BLZ",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 94.99419,
+        "male": 96.47629,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 73.35268,
+        "male": 68.98259,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 9127,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Benin",
+      "code": "BEN",
+      "formal": {
+        "value": 59,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.6664166,
+        "year": 2020
+      },
+      "primary": {
+        "female": 83.58132,
+        "male": 96.51784,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 39.81058,
+        "male": 53.18202,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 752277,
+        "year": 2013
+      }
+    },
+    {
+      "name": "Bermuda",
+      "code": "BMU",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 90.61033,
+        "male": 94.744,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 78.06986,
+        "male": 67.61204,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 1634,
+        "year": 2011
+      }
+    },
+    {
+      "name": "Bhutan",
+      "code": "BTN",
+      "formal": {
+        "value": 61,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.3267903,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.54243,
+        "male": 87.52499,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 76.54685,
+        "male": 64.10904,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 22162,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Bolivia",
+      "code": "BOL",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 92.7218,
+        "male": 92.97549,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 76.97286,
+        "male": 76.15256,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 351101,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "code": "BIH",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.801883,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Botswana",
+      "code": "BWA",
+      "formal": null,
+      "lays": {
+        "value": 5.0830455,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.10205,
+        "male": 87.22083,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 63.7512,
+        "male": 55.83538,
+        "year": 2003
+      },
+      "outOfSchool": {
+        "total": 51638,
+        "year": 2003
+      }
+    },
+    {
+      "name": "Brazil",
+      "code": "BRA",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.8728395,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.68207,
+        "male": 94.77706,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 83.18157,
+        "male": 80.33465,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2552313,
+        "year": 2011
+      }
+    },
+    {
+      "name": "British Virgin Islands",
+      "code": "VGB",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 94.04601,
+        "male": 94.17098,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 71.86068,
+        "male": 64.48184,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 815,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Brunei",
+      "code": "BRN",
+      "formal": null,
+      "lays": {
+        "value": 9.218924,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.14344,
+        "male": 97.83248,
+        "year": 1995
+      },
+      "secondary": {
+        "female": 84.048,
+        "male": 81.32889,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 6610,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Bulgaria",
+      "code": "BGR",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.687309,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.31274,
+        "male": 86.57095,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 87.85868,
+        "male": 90.18541,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 103302,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Burkina Faso",
+      "code": "BFA",
+      "formal": {
+        "value": 36,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.5330615,
+        "year": 2020
+      },
+      "primary": {
+        "female": 77.69237,
+        "male": 79.56541,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 31.69258,
+        "male": 30.33627,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 2505385,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Burundi",
+      "code": "BDI",
+      "formal": {
+        "value": 66,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.1646743,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.09198,
+        "male": 91.52725,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 31.01462,
+        "male": 24.03288,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 837733,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Cambodia",
+      "code": "KHM",
+      "formal": {
+        "value": 83,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.8439803,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.19264,
+        "male": 90.33487,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 36.66987,
+        "male": 39.91728,
+        "year": 2008
+      },
+      "outOfSchool": {
+        "total": 885901,
+        "year": 2008
+      }
+    },
+    {
+      "name": "Cameroon",
+      "code": "CMR",
+      "formal": {
+        "value": 88,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.2868743,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.71914,
+        "male": 96.96492,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 43.0281,
+        "male": 48.92577,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 1697032,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Canada",
+      "code": "CAN",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.724046,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.95292,
+        "male": 99.04145,
+        "year": 1998
+      },
+      "secondary": {
+        "female": 100,
+        "male": 99.62981,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 84667,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Cape Verde",
+      "code": "CPV",
+      "formal": {
+        "value": 91,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 92.55145,
+        "male": 94.27525,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 74.47218,
+        "male": 66.42105,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 16063,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Cayman Islands",
+      "code": "CYM",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": {
+        "total": 1509,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Central African Republic",
+      "code": "CAF",
+      "formal": {
+        "value": 79,
+        "year": 2020
+      },
+      "lays": {
+        "value": 2.6961548,
+        "year": 2020
+      },
+      "primary": {
+        "female": 58.95938,
+        "male": 73.58041,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 9.70857,
+        "male": 15.72045,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 738377,
+        "year": 2012
+      }
+    },
+    {
+      "name": "Chad",
+      "code": "TCD",
+      "formal": {
+        "value": 44,
+        "year": 2020
+      },
+      "lays": {
+        "value": 2.830429,
+        "year": 2020
+      },
+      "primary": {
+        "female": 64.07191,
+        "male": 82.19736,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 12.28557,
+        "male": 25.37613,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 2513503,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Chile",
+      "code": "CHL",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.40743,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.76194,
+        "male": 94.72014,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 89.88541,
+        "male": 87.45981,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 91430,
+        "year": 2018
+      }
+    },
+    {
+      "name": "China",
+      "code": "CHN",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.270027,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.3706,
+        "male": 90.26422,
+        "year": 1997
+      },
+      "secondary": {
+        "female": 36.26,
+        "male": 55.11,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Colombia",
+      "code": "COL",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.622162,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.16194,
+        "male": 92.68858,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 80.16872,
+        "male": 74.88658,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 635516,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Comoros",
+      "code": "COM",
+      "formal": {
+        "value": 81,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.12939,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.68777,
+        "male": 80.81761,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 51.66721,
+        "male": 49.09022,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 61985,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Congo",
+      "code": "COG",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.2851167,
+        "year": 2020
+      },
+      "primary": {
+        "female": 91.64617,
+        "male": 84.16448,
+        "year": 2012
+      },
+      "secondary": null,
+      "outOfSchool": {
+        "total": 95080,
+        "year": 1976
+      }
+    },
+    {
+      "name": "Costa Rica",
+      "code": "CRI",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.993311,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.29905,
+        "male": 96.38346,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 84.30884,
+        "male": 80.66948,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 13659,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "code": "CIV",
+      "formal": {
+        "value": 65,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.811591,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.60521,
+        "male": 94.02388,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 35.05883,
+        "male": 45.34263,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 2241829,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Croatia",
+      "code": "HRV",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.446162,
+        "year": 2020
+      },
+      "primary": {
+        "female": 87.35711,
+        "male": 87.917,
+        "year": 2011
+      },
+      "secondary": {
+        "female": 94.05053,
+        "male": 90.81997,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 28304,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Cuba",
+      "code": "CUB",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 97.5384,
+        "male": 97.93044,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 86.70001,
+        "male": 81.79969,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 113939,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Curacao",
+      "code": "CUW",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Cyprus",
+      "code": "CYP",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.91709,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.89554,
+        "male": 97.11105,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 95.3969,
+        "male": 95.27911,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2253,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Czechia",
+      "code": "CZE",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.116524,
+        "year": 2020
+      },
+      "primary": {
+        "female": 89.48699,
+        "male": 86.8173,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 91.49009,
+        "male": 89.59659,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 18394,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Democratic Republic of Congo",
+      "code": "COD",
+      "formal": {
+        "value": 90,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.5322757,
+        "year": 2020
+      },
+      "primary": {
+        "female": 35.88598,
+        "male": 37.71416,
+        "year": 1999
+      },
+      "secondary": {
+        "female": 12.35144,
+        "male": 24.23003,
+        "year": 1994
+      },
+      "outOfSchool": {
+        "total": 5882356,
+        "year": 1994
+      }
+    },
+    {
+      "name": "Denmark",
+      "code": "DNK",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.098828,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.50205,
+        "male": 98.24892,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 92.25643,
+        "male": 89.6541,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 25708,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Djibouti",
+      "code": "DJI",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 66.478,
+        "male": 66.48243,
+        "year": 2019
+      },
+      "secondary": {
+        "female": 37.27547,
+        "male": 38.26583,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 105979,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Dominica",
+      "code": "DMA",
+      "formal": null,
+      "lays": {
+        "value": 8.008872,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.12001,
+        "male": 86.67771,
+        "year": 2009
+      },
+      "secondary": {
+        "female": 91.18397,
+        "male": 84.38385,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 632,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Dominican Republic",
+      "code": "DOM",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.558533,
+        "year": 2020
+      },
+      "primary": {
+        "female": 92.68957,
+        "male": 92.73669,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 74.54667,
+        "male": 66.76219,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 205006,
+        "year": 2019
+      }
+    },
+    {
+      "name": "East Timor",
+      "code": "TLS",
+      "formal": {
+        "value": 79,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.292721,
+        "year": 2020
+      },
+      "primary": {
+        "female": 92.9498,
+        "male": 91.69055,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 67.0025,
+        "male": 58.58363,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 41180,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Ecuador",
+      "code": "ECU",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.69649,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.06828,
+        "male": 93.05199,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 86.0294,
+        "male": 83.3652,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 253504,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Egypt",
+      "code": "EGY",
+      "formal": {
+        "value": 77,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.5293627,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.77074,
+        "male": 98.31666,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 83.12511,
+        "male": 82.44713,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1427701,
+        "year": 2019
+      }
+    },
+    {
+      "name": "El Salvador",
+      "code": "SLV",
+      "formal": {
+        "value": 88,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.6372886,
+        "year": 2020
+      },
+      "primary": {
+        "female": 81.41932,
+        "male": 80.58923,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 62.55455,
+        "male": 61.12096,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 282402,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Equatorial Guinea",
+      "code": "GNQ",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 44.00494,
+        "male": 42.97704,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 17.87846,
+        "male": 22.77325,
+        "year": 2005
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Eritrea",
+      "code": "ERI",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 48.97839,
+        "male": 53.82856,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 40.25675,
+        "male": 42.8463,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 474639,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Estonia",
+      "code": "EST",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.719313,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.22231,
+        "male": 93.17159,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 95.49697,
+        "male": 93.28745,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2809,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Eswatini",
+      "code": "SWZ",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.5254297,
+        "year": 2020
+      },
+      "primary": {
+        "female": 82.37601,
+        "male": 82.66946,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 47.09057,
+        "male": 36.35775,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 42391,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Ethiopia",
+      "code": "ETH",
+      "formal": {
+        "value": 62,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.3491125,
+        "year": 2020
+      },
+      "primary": {
+        "female": 81.45238,
+        "male": 87.73222,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 30.3126,
+        "male": 31.30377,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 10300638,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Fiji",
+      "code": "FJI",
+      "formal": null,
+      "lays": {
+        "value": 6.951136,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.4174,
+        "male": 99.02261,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 88.84323,
+        "male": 80.44146,
+        "year": 2012
+      },
+      "outOfSchool": {
+        "total": 15290,
+        "year": 2012
+      }
+    },
+    {
+      "name": "Finland",
+      "code": "FIN",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.738752,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.75032,
+        "male": 98.51376,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 96.3946,
+        "male": 95.82859,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 11564,
+        "year": 2018
+      }
+    },
+    {
+      "name": "France",
+      "code": "FRA",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.2687235,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.11794,
+        "male": 98.53893,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 95.32789,
+        "male": 94.0351,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 144099,
+        "year": 2018
+      }
+    },
+    {
+      "name": "French Polynesia",
+      "code": "PYF",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 93.09724,
+        "male": 93.51085,
+        "year": 1985
+      },
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Gabon",
+      "code": "GAB",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.024927,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.83163,
+        "male": 90.98443,
+        "year": 1997
+      },
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Gambia",
+      "code": "GMB",
+      "formal": {
+        "value": 69,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.3754196,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.63495,
+        "male": 73.06389,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 8.91362,
+        "male": 20.36067,
+        "year": 1986
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Georgia",
+      "code": "GEO",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.273992,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.19462,
+        "male": 97.60081,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 96.84329,
+        "male": 95.15542,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 9354,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Germany",
+      "code": "DEU",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.03309,
+        "year": 2020
+      },
+      "primary": {
+        "female": 91.32272,
+        "male": 89.56259,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 84.68996,
+        "male": 85.86768,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 584808,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Ghana",
+      "code": "GHA",
+      "formal": {
+        "value": 71,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.9587283,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.60582,
+        "male": 85.72872,
+        "year": 2019
+      },
+      "secondary": {
+        "female": 57.88249,
+        "male": 56.6328,
+        "year": 2019
+      },
+      "outOfSchool": {
+        "total": 760252,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Gibraltar",
+      "code": "GIB",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": {
+        "female": 91.58576,
+        "male": 96.0251,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 194,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Greece",
+      "code": "GRC",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.964251,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.45671,
+        "male": 97.99765,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 92.61503,
+        "male": 94.04781,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 37796,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Grenada",
+      "code": "GRD",
+      "formal": null,
+      "lays": {
+        "value": 8.273588,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.08349,
+        "male": 93.29277,
+        "year": 2005
+      },
+      "secondary": {
+        "female": 82.76135,
+        "male": 92.51908,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1332,
+        "year": 2005
+      }
+    },
+    {
+      "name": "Guatemala",
+      "code": "GTM",
+      "formal": {
+        "value": 81,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.29769,
+        "year": 2020
+      },
+      "primary": {
+        "female": 87.03699,
+        "male": 86.74199,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 42.97926,
+        "male": 44.54363,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1312521,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Guinea",
+      "code": "GIN",
+      "formal": {
+        "value": 42,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.56822,
+        "year": 2020
+      },
+      "primary": {
+        "female": 68.77121,
+        "male": 83.15577,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 25.56081,
+        "male": 38.73981,
+        "year": 2014
+      },
+      "outOfSchool": {
+        "total": 1432010,
+        "year": 2014
+      }
+    },
+    {
+      "name": "Guinea-Bissau",
+      "code": "GNB",
+      "formal": {
+        "value": 59,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 69.51317,
+        "male": 73.00194,
+        "year": 2010
+      },
+      "secondary": {
+        "female": 6.12355,
+        "male": 11.04925,
+        "year": 2000
+      },
+      "outOfSchool": {
+        "total": 183147,
+        "year": 2000
+      }
+    },
+    {
+      "name": "Guyana",
+      "code": "GUY",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.7632494,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.35653,
+        "male": 93.03217,
+        "year": 2010
+      },
+      "secondary": {
+        "female": 84.39333,
+        "male": 80.3473,
+        "year": 2012
+      },
+      "outOfSchool": {
+        "total": 16002,
+        "year": 2012
+      }
+    },
+    {
+      "name": "Haiti",
+      "code": "HTI",
+      "formal": {
+        "value": 84,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.1498604,
+        "year": 2020
+      },
+      "primary": {
+        "female": 57.36856,
+        "male": 58.84027,
+        "year": 1997
+      },
+      "secondary": {
+        "female": 11.28,
+        "male": 13.17,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Honduras",
+      "code": "HND",
+      "formal": {
+        "value": 89,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.133804,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.92844,
+        "male": 79.29462,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 46.71862,
+        "male": 40.95284,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 619551,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Hong Kong",
+      "code": "HKG",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.886783,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.16782,
+        "male": 93.46964,
+        "year": 1996
+      },
+      "secondary": {
+        "female": 96.54371,
+        "male": 95.76465,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 19580,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Hungary",
+      "code": "HUN",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.271568,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.10324,
+        "male": 91.52842,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 89.51638,
+        "male": 89.05489,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 76683,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Iceland",
+      "code": "ISL",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.718311,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.37185,
+        "male": 99.53291,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 92.39913,
+        "male": 90.18292,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2260,
+        "year": 2018
+      }
+    },
+    {
+      "name": "India",
+      "code": "IND",
+      "formal": {
+        "value": 73,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.1021705,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.02689,
+        "male": 91.57047,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 62.40373,
+        "male": 60.94448,
+        "year": 2013
+      },
+      "outOfSchool": {
+        "total": 61173732,
+        "year": 2013
+      }
+    },
+    {
+      "name": "Indonesia",
+      "code": "IDN",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.8277683,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.9674,
+        "male": 95.88766,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 79.88474,
+        "male": 77.64231,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 6991253,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Iran",
+      "code": "IRN",
+      "formal": {
+        "value": 88,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.192462,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.51399,
+        "male": 98.33842,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 80.37532,
+        "male": 82.33494,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1028471,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Iraq",
+      "code": "IRQ",
+      "formal": {
+        "value": 90,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.0308604,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.91796,
+        "male": 98.36202,
+        "year": 2007
+      },
+      "secondary": {
+        "female": 40.25403,
+        "male": 49.797,
+        "year": 2007
+      },
+      "outOfSchool": {
+        "total": 1770555,
+        "year": 2007
+      }
+    },
+    {
+      "name": "Ireland",
+      "code": "IRL",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.594797,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.31237,
+        "male": 97.7316,
+        "year": 2011
+      },
+      "secondary": {
+        "female": 98.72828,
+        "male": 97.33072,
+        "year": 2012
+      },
+      "outOfSchool": {
+        "total": 2749,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Israel",
+      "code": "ISR",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.586509,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": {
+        "female": 100,
+        "male": 98.03686,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 6782,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Italy",
+      "code": "ITA",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.451879,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.36984,
+        "male": 95.92537,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 95.29366,
+        "male": 94.0774,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 279576,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Jamaica",
+      "code": "JAM",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.057986,
+        "year": 2020
+      },
+      "primary": {
+        "female": 81.26045,
+        "male": 80.78449,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 76.31102,
+        "male": 71.72318,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 94999,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Japan",
+      "code": "JPN",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.735149,
+        "year": 2020
+      },
+      "primary": {
+        "female": 100,
+        "male": 99.99,
+        "year": 1980
+      },
+      "secondary": {
+        "female": 94,
+        "male": 92.04,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Jordan",
+      "code": "JOR",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.6661263,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.17565,
+        "male": 81.53623,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 63.52398,
+        "male": 61.68659,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 705567,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Kazakhstan",
+      "code": "KAZ",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.127437,
+        "year": 2020
+      },
+      "primary": {
+        "female": 89.03375,
+        "male": 89.98124,
+        "year": 2007
+      },
+      "secondary": {
+        "female": 93.25123,
+        "male": 92.59102,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 17280,
+        "year": 2011
+      }
+    },
+    {
+      "name": "Kenya",
+      "code": "KEN",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.469239,
+        "year": 2020
+      },
+      "primary": {
+        "female": 81.68963,
+        "male": 78.2704,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 45.79807,
+        "male": 49.04343,
+        "year": 2009
+      },
+      "outOfSchool": {
+        "total": 1923965,
+        "year": 2009
+      }
+    },
+    {
+      "name": "Kiribati",
+      "code": "KIR",
+      "formal": null,
+      "lays": {
+        "value": 7.381945,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.35192,
+        "male": 98.48899,
+        "year": 1989
+      },
+      "secondary": {
+        "female": 72.94061,
+        "male": 65.55855,
+        "year": 2005
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Kosovo",
+      "code": "OWID_KOS",
+      "formal": null,
+      "lays": {
+        "value": 7.8708215,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Kuwait",
+      "code": "KWT",
+      "formal": {
+        "value": 92,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.382034,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.86493,
+        "male": 78.9513,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 88.71225,
+        "male": 84.50138,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 39467,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Kyrgyzstan",
+      "code": "KGZ",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.652101,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.83152,
+        "male": 90.38889,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 84.12084,
+        "male": 84.64377,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 68327,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Laos",
+      "code": "LAO",
+      "formal": {
+        "value": 83,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.252321,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.64573,
+        "male": 92.25867,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 59.35568,
+        "male": 60.65005,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 413079,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Latvia",
+      "code": "LVA",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.978801,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.82776,
+        "male": 95.80282,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 94.93903,
+        "male": 92.71269,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 4185,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Lebanon",
+      "code": "LBN",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.3352394,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Lesotho",
+      "code": "LSO",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.314051,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.38934,
+        "male": 93.23133,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 50.02598,
+        "male": 32.73142,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 68886,
+        "year": 2016
+      }
+    },
+    {
+      "name": "Liberia",
+      "code": "LBR",
+      "formal": {
+        "value": 35,
+        "year": 2020
+      },
+      "lays": {
+        "value": 2.2065024,
+        "year": 2020
+      },
+      "primary": {
+        "female": 44.40058,
+        "male": 44.11589,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 14.61057,
+        "male": 16.74498,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 182065,
+        "year": 2014
+      }
+    },
+    {
+      "name": "Libya",
+      "code": "LBY",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 80.66,
+        "male": 99.99,
+        "year": 1980
+      },
+      "secondary": {
+        "female": 27.47,
+        "male": 85.92,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Liechtenstein",
+      "code": "LIE",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 90.11815,
+        "male": 91.24473,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 74.38495,
+        "male": 97.47292,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 256,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Lithuania",
+      "code": "LTU",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.975232,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.18639,
+        "male": 95.58882,
+        "year": 2003
+      },
+      "secondary": {
+        "female": 98.3545,
+        "male": 98.49294,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2239,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Luxembourg",
+      "code": "LUX",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.795577,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.07074,
+        "male": 94.76454,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 85.22662,
+        "male": 82.02628,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 6537,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Macao",
+      "code": "MAC",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.573814,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.39243,
+        "male": 96.39843,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 88.4108,
+        "male": 84.55769,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 2342,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Madagascar",
+      "code": "MDG",
+      "formal": {
+        "value": 81,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.713441,
+        "year": 2020
+      },
+      "primary": {
+        "female": 77.78632,
+        "male": 77.65787,
+        "year": 2003
+      },
+      "secondary": {
+        "female": 31.03119,
+        "male": 28.66958,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1977063,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Malawi",
+      "code": "MWI",
+      "formal": {
+        "value": 82,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.5056524,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.08693,
+        "male": 91.94948,
+        "year": 2007
+      },
+      "secondary": {
+        "female": 34.76096,
+        "male": 33.7171,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 971976,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Malaysia",
+      "code": "MYS",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.889285,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.8099,
+        "male": 99.97004,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 75.42821,
+        "male": 69.18652,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 821680,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Maldives",
+      "code": "MDV",
+      "formal": {
+        "value": 90,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 96.40703,
+        "male": 94.48842,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 50.58598,
+        "male": 43.63782,
+        "year": 2002
+      },
+      "outOfSchool": {
+        "total": 8519,
+        "year": 2002
+      }
+    },
+    {
+      "name": "Mali",
+      "code": "MLI",
+      "formal": {
+        "value": 30,
+        "year": 2020
+      },
+      "lays": {
+        "value": 2.5783932,
+        "year": 2020
+      },
+      "primary": {
+        "female": 55.75683,
+        "male": 62.02415,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 26.81248,
+        "male": 32.95999,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 2954880,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Malta",
+      "code": "MLT",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.193024,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.13231,
+        "male": 97.60774,
+        "year": 1997
+      },
+      "secondary": {
+        "female": 94.47046,
+        "male": 91.52666,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1879,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Marshall Islands",
+      "code": "MHL",
+      "formal": null,
+      "lays": {
+        "value": 5.659488,
+        "year": 2020
+      },
+      "primary": {
+        "female": 74.82014,
+        "male": 71.551,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 58.42967,
+        "male": 53.41091,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 5485,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Mauritania",
+      "code": "MRT",
+      "formal": null,
+      "lays": {
+        "value": 4.2314367,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.85963,
+        "male": 78.32501,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 31.72382,
+        "male": 30.24987,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 430249,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Mauritius",
+      "code": "MUS",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.405725,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.22058,
+        "male": 94.88678,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 87.0561,
+        "male": 81.66395,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 19420,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Mexico",
+      "code": "MEX",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.824254,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.42918,
+        "male": 97.02361,
+        "year": 1998
+      },
+      "secondary": {
+        "female": 82.50117,
+        "male": 79.84907,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2374880,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Micronesia (country)",
+      "code": "FSM",
+      "formal": null,
+      "lays": {
+        "value": 7.186352,
+        "year": 2020
+      },
+      "primary": {
+        "female": 85.6523,
+        "male": 85.27057,
+        "year": 2015
+      },
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Moldova",
+      "code": "MDA",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.288821,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.19406,
+        "male": 86.42633,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 77.59551,
+        "male": 78.29615,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 70875,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Mongolia",
+      "code": "MNG",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.153257,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.22082,
+        "male": 96.76547,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 86.07653,
+        "male": 77.73921,
+        "year": 2006
+      },
+      "outOfSchool": {
+        "total": 53067,
+        "year": 2006
+      }
+    },
+    {
+      "name": "Montenegro",
+      "code": "MNE",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.9080925,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.08448,
+        "male": 95.37896,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 89.75502,
+        "male": 88.45482,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 5918,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Morocco",
+      "code": "MAR",
+      "formal": {
+        "value": 66,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.3176813,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.96158,
+        "male": 96.83048,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 64.49911,
+        "male": 64.48602,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 682493,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Mozambique",
+      "code": "MOZ",
+      "formal": {
+        "value": 45.999996,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.471788,
+        "year": 2020
+      },
+      "primary": {
+        "female": 92.4766,
+        "male": 95.37994,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 19.3244,
+        "male": 19.23149,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 2148321,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Myanmar",
+      "code": "MMR",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.787967,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.4284,
+        "male": 89.58032,
+        "year": 2010
+      },
+      "secondary": {
+        "female": 66.63893,
+        "male": 61.49661,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1824113,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Namibia",
+      "code": "NAM",
+      "formal": {
+        "value": 93,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.106065,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.14792,
+        "male": 94.28818,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 57.81182,
+        "male": 46.12255,
+        "year": 2007
+      },
+      "outOfSchool": {
+        "total": 73237,
+        "year": 2007
+      }
+    },
+    {
+      "name": "Nauru",
+      "code": "NRU",
+      "formal": null,
+      "lays": {
+        "value": 6.5116167,
+        "year": 2020
+      },
+      "primary": {
+        "female": 82.61538,
+        "male": 77.77778,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 72.9097,
+        "male": 70.71547,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 353,
+        "year": 2016
+      }
+    },
+    {
+      "name": "Nepal",
+      "code": "NPL",
+      "formal": {
+        "value": 67,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.226661,
+        "year": 2020
+      },
+      "primary": {
+        "female": 74.78198,
+        "male": 85.96715,
+        "year": 2004
+      },
+      "secondary": {
+        "female": 62.81848,
+        "male": 60.93904,
+        "year": 2019
+      },
+      "outOfSchool": {
+        "total": 640329,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Netherlands",
+      "code": "NLD",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.539022,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.08544,
+        "male": 98.23325,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 93.74044,
+        "male": 92.61802,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 21593,
+        "year": 2018
+      }
+    },
+    {
+      "name": "New Caledonia",
+      "code": "NCL",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZL",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.390235,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.86377,
+        "male": 98.09333,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 97.71525,
+        "male": 96.04486,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 8391,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Nicaragua",
+      "code": "NIC",
+      "formal": {
+        "value": 85,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.747723,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.96627,
+        "male": 93.87419,
+        "year": 2010
+      },
+      "secondary": {
+        "female": 52.40421,
+        "male": 44.6393,
+        "year": 2010
+      },
+      "outOfSchool": {
+        "total": 165273,
+        "year": 2010
+      }
+    },
+    {
+      "name": "Niger",
+      "code": "NER",
+      "formal": {
+        "value": 33,
+        "year": 2020
+      },
+      "lays": {
+        "value": 2.682462,
+        "year": 2020
+      },
+      "primary": {
+        "female": 60.19768,
+        "male": 69.89238,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 17.06071,
+        "male": 22.96816,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 3615014,
+        "year": 2017
+      }
+    },
+    {
+      "name": "North Korea",
+      "code": "PRK",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 94.05251,
+        "male": 94.00443,
+        "year": 2009
+      },
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "North Macedonia",
+      "code": "MKD",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.296405,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.86301,
+        "male": 94.91195,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 77.59176,
+        "male": 80.20674,
+        "year": 2005
+      },
+      "outOfSchool": {
+        "total": 57783,
+        "year": 2005
+      }
+    },
+    {
+      "name": "Norway",
+      "code": "NOR",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.233873,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.79021,
+        "male": 99.86322,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 95.62558,
+        "male": 95.59103,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 15843,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Oman",
+      "code": "OMN",
+      "formal": null,
+      "lays": {
+        "value": 8.644991,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.17882,
+        "male": 94.74416,
+        "year": 2011
+      },
+      "secondary": {
+        "female": 93.15358,
+        "male": 99.30491,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 28032,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Pakistan",
+      "code": "PAK",
+      "formal": {
+        "value": 57,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.079235,
+        "year": 2020
+      },
+      "primary": {
+        "female": 61.56655,
+        "male": 73.16876,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 34.18399,
+        "male": 40.36689,
+        "year": 2018
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Palau",
+      "code": "PLW",
+      "formal": null,
+      "lays": {
+        "value": 8.692236,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Palestine",
+      "code": "PSE",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.047291,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.04651,
+        "male": 94.64789,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 91.23447,
+        "male": 83.37074,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 110006,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Panama",
+      "code": "PAN",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.4808674,
+        "year": 2020
+      },
+      "primary": {
+        "female": 85.90651,
+        "male": 86.55897,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 65.94409,
+        "male": 61.71676,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 176478,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Papua New Guinea",
+      "code": "PNG",
+      "formal": null,
+      "lays": {
+        "value": 5.9989457,
+        "year": 2020
+      },
+      "primary": {
+        "female": 71.00542,
+        "male": 76.12901,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 29.18538,
+        "male": 35.38656,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 458849,
+        "year": 2016
+      }
+    },
+    {
+      "name": "Paraguay",
+      "code": "PRY",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.976486,
+        "year": 2020
+      },
+      "primary": {
+        "female": 87.26503,
+        "male": 87.13291,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 65.97249,
+        "male": 65.80062,
+        "year": 2012
+      },
+      "outOfSchool": {
+        "total": 256631,
+        "year": 2012
+      }
+    },
+    {
+      "name": "Peru",
+      "code": "PER",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.632247,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.05232,
+        "male": 92.42602,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 87.71031,
+        "male": 90.92061,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 260640,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Philippines",
+      "code": "PHL",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.492334,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.69001,
+        "male": 93.85718,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 71.3301,
+        "male": 60.15612,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 1206755,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Poland",
+      "code": "POL",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.374183,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.61223,
+        "male": 95.94851,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 94.23769,
+        "male": 93.93706,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 111932,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Portugal",
+      "code": "PRT",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.310053,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.19088,
+        "male": 97.92208,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 95.3391,
+        "male": 94.01344,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 5326,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Puerto Rico",
+      "code": "PRI",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 76.84272,
+        "male": 75.7346,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 79.2919,
+        "male": 72.87049,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 102684,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Qatar",
+      "code": "QAT",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.77822,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.16615,
+        "male": 93.07967,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 91.7859,
+        "male": 96.0349,
+        "year": 2010
+      },
+      "outOfSchool": {
+        "total": 6179,
+        "year": 2010
+      }
+    },
+    {
+      "name": "Reunion",
+      "code": "REU",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 100,
+        "male": 57.74,
+        "year": 1980
+      },
+      "secondary": {
+        "female": 65.72,
+        "male": 39.44,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Romania",
+      "code": "ROU",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.369189,
+        "year": 2020
+      },
+      "primary": {
+        "female": 82.0348,
+        "male": 82.41144,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 83.3281,
+        "male": 82.39479,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 370861,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Russia",
+      "code": "RUS",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.898087,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.84015,
+        "male": 96.63333,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 90.97303,
+        "male": 90.39799,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 109649,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Rwanda",
+      "code": "RWA",
+      "formal": {
+        "value": 80,
+        "year": 2020
+      },
+      "lays": {
+        "value": 3.9257712,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.13837,
+        "male": 94.44055,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 38.78909,
+        "male": 32.92642,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 547276,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "code": "KNA",
+      "formal": null,
+      "lays": {
+        "value": 8.477751,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.90598,
+        "male": 96.74535,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 99.6962,
+        "male": 96.26943,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 165,
+        "year": 2013
+      }
+    },
+    {
+      "name": "Saint Lucia",
+      "code": "LCA",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.4803295,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.08382,
+        "male": 94.73013,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 81.71289,
+        "male": 80.91649,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 2083,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "code": "VCT",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.71073,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.18621,
+        "male": 90.69016,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 91.64213,
+        "male": 87.44717,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 585,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Samoa",
+      "code": "WSM",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.2451687,
+        "year": 2020
+      },
+      "primary": {
+        "female": 90.67553,
+        "male": 90.27031,
+        "year": 1999
+      },
+      "secondary": {
+        "female": 89.73174,
+        "male": 81.59628,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 2320,
+        "year": 2016
+      }
+    },
+    {
+      "name": "San Marino",
+      "code": "SMR",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 87.17201,
+        "male": 83.18241,
+        "year": 2000
+      },
+      "secondary": {
+        "female": 62.5,
+        "male": 70.17134,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 911,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "code": "STP",
+      "formal": {
+        "value": 93,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 93.00099,
+        "male": 93.15014,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 68.83567,
+        "male": 61.7004,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 7345,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Saudi Arabia",
+      "code": "SAU",
+      "formal": {
+        "value": 92,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.8881774,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.43822,
+        "male": 94.64963,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 94.10711,
+        "male": 98.52917,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 155713,
+        "year": 2016
+      }
+    },
+    {
+      "name": "Senegal",
+      "code": "SEN",
+      "formal": {
+        "value": 53,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.838319,
+        "year": 2020
+      },
+      "primary": {
+        "female": 79.59276,
+        "male": 71.27036,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 39.42459,
+        "male": 35.9396,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1824624,
+        "year": 2006
+      }
+    },
+    {
+      "name": "Serbia",
+      "code": "SRB",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.752607,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.58089,
+        "male": 94.52288,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 92.5323,
+        "male": 91.62383,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 45473,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Seychelles",
+      "code": "SYC",
+      "formal": null,
+      "lays": {
+        "value": 9.700825,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.32138,
+        "male": 93.52348,
+        "year": 2002
+      },
+      "secondary": {
+        "female": 82.59028,
+        "male": 77.63271,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 1169,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Sierra Leone",
+      "code": "SLE",
+      "formal": {
+        "value": 51,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.8547077,
+        "year": 2020
+      },
+      "primary": {
+        "female": 95.49615,
+        "male": 94.74157,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 41.00903,
+        "male": 42.52242,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 719750,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Singapore",
+      "code": "SGP",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 12.81329,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": {
+        "female": 99.79816,
+        "male": 99.7717,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 956,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Sint Maarten (Dutch part)",
+      "code": "SXM",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": {
+        "female": 71.60574,
+        "male": 67.82787,
+        "year": 2014
+      },
+      "outOfSchool": {
+        "total": 507,
+        "year": 2014
+      }
+    },
+    {
+      "name": "Slovakia",
+      "code": "SVK",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.799783,
+        "year": 2020
+      },
+      "primary": {
+        "female": 84.10775,
+        "male": 82.12587,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 85.3043,
+        "male": 84.23779,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 46056,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Slovenia",
+      "code": "SVN",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.370939,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.82186,
+        "male": 97.50905,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 96.62219,
+        "male": 94.81207,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 2529,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Solomon Islands",
+      "code": "SLB",
+      "formal": null,
+      "lays": {
+        "value": 4.675106,
+        "year": 2020
+      },
+      "primary": {
+        "female": 67.82703,
+        "male": 67.14029,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 28.91144,
+        "male": 32.94859,
+        "year": 2007
+      },
+      "outOfSchool": {
+        "total": 48191,
+        "year": 2007
+      }
+    },
+    {
+      "name": "Somalia",
+      "code": "SOM",
+      "formal": {
+        "value": 57,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": {
+        "total": 1258138,
+        "year": 1980
+      }
+    },
+    {
+      "name": "South Africa",
+      "code": "ZAF",
+      "formal": {
+        "value": 96,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.603404,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.70383,
+        "male": 87.31522,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 78.52272,
+        "male": 65.42324,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1724567,
+        "year": 2018
+      }
+    },
+    {
+      "name": "South Korea",
+      "code": "KOR",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.684028,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.15902,
+        "male": 97.34545,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 97.80743,
+        "male": 98.19101,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 125018,
+        "year": 2018
+      }
+    },
+    {
+      "name": "South Sudan",
+      "code": "SSD",
+      "formal": null,
+      "lays": {
+        "value": 2.5113463,
+        "year": 2020
+      },
+      "primary": {
+        "female": 30.38834,
+        "male": 39.91466,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 4.49366,
+        "male": 6.45559,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 2003570,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Spain",
+      "code": "ESP",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.514696,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.64003,
+        "male": 96.92663,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 97.75094,
+        "male": 96.05046,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 118762,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Sri Lanka",
+      "code": "LKA",
+      "formal": null,
+      "lays": {
+        "value": 8.462184,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.37613,
+        "male": 98.13976,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 92.25549,
+        "male": 89.82158,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 222092,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Sudan",
+      "code": "SDN",
+      "formal": {
+        "value": 50,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.301438,
+        "year": 2020
+      },
+      "primary": {
+        "female": 58.91671,
+        "male": 61.06519,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 30.72621,
+        "male": 32.25343,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 4659594,
+        "year": 2011
+      }
+    },
+    {
+      "name": "Suriname",
+      "code": "SUR",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 87.72937,
+        "male": 84.43989,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 63.96008,
+        "male": 52.04255,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 24046,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Sweden",
+      "code": "SWE",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.580874,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.11789,
+        "male": 98.73669,
+        "year": 2008
+      },
+      "secondary": {
+        "female": 99.46348,
+        "male": 99.80837,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 7063,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Switzerland",
+      "code": "CHE",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.933773,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.57616,
+        "male": 93.82062,
+        "year": 2012
+      },
+      "secondary": {
+        "female": 83.93147,
+        "male": 86.66088,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 65832,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Syria",
+      "code": "SYR",
+      "formal": {
+        "value": 88,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 67.03999,
+        "male": 68.85176,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 48.07895,
+        "male": 48.90337,
+        "year": 2013
+      },
+      "outOfSchool": {
+        "total": 2233645,
+        "year": 2013
+      }
+    },
+    {
+      "name": "Taiwan",
+      "code": "TWN",
+      "formal": null,
+      "lays": null,
+      "primary": {
+        "female": 97.02,
+        "male": 98.98,
+        "year": 1980
+      },
+      "secondary": {
+        "female": 69.96,
+        "male": 99.99,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Tajikistan",
+      "code": "TJK",
+      "formal": {
+        "value": 98,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.785475,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.01297,
+        "male": 97.14264,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 78.77399,
+        "male": 87.47726,
+        "year": 2011
+      },
+      "outOfSchool": {
+        "total": 194381,
+        "year": 2011
+      }
+    },
+    {
+      "name": "Tanzania",
+      "code": "TZA",
+      "formal": {
+        "value": 88,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.4849176,
+        "year": 2020
+      },
+      "primary": {
+        "female": 82.84537,
+        "male": 79.84613,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 27.31307,
+        "male": 25.79293,
+        "year": 2018
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Thailand",
+      "code": "THA",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.68309,
+        "year": 2020
+      },
+      "primary": {
+        "female": 97.85243,
+        "male": 98.30077,
+        "year": 2009
+      },
+      "secondary": {
+        "female": 77.54404,
+        "male": 77.01047,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 1383532,
+        "year": 2009
+      }
+    },
+    {
+      "name": "Togo",
+      "code": "TGO",
+      "formal": null,
+      "lays": {
+        "value": 5.9727387,
+        "year": 2020
+      },
+      "primary": {
+        "female": 88.30915,
+        "male": 93.13954,
+        "year": 2018
+      },
+      "secondary": {
+        "female": 33.45215,
+        "male": 48.52573,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 507325,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Tonga",
+      "code": "TON",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.1402106,
+        "year": 2020
+      },
+      "primary": {
+        "female": 87.71564,
+        "male": 92.99873,
+        "year": 1999
+      },
+      "secondary": {
+        "female": 83.70213,
+        "male": 80.56171,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 2309,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "code": "TTO",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.115808,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.83918,
+        "male": 95.71419,
+        "year": 2010
+      },
+      "secondary": {
+        "female": 75.16607,
+        "male": 70.19337,
+        "year": 2004
+      },
+      "outOfSchool": {
+        "total": 24274,
+        "year": 2004
+      }
+    },
+    {
+      "name": "Tunisia",
+      "code": "TUN",
+      "formal": {
+        "value": 84,
+        "year": 2020
+      },
+      "lays": {
+        "value": 6.494052,
+        "year": 2020
+      },
+      "primary": {
+        "female": 98.60494,
+        "male": 96.53894,
+        "year": 2009
+      },
+      "secondary": {
+        "female": 26.18833,
+        "male": 38.35517,
+        "year": 1985
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Turkey",
+      "code": "TUR",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.227495,
+        "year": 2020
+      },
+      "primary": {
+        "female": 87.18836,
+        "male": 88.58257,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 86.04436,
+        "male": 88.3655,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 1521931,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Turkmenistan",
+      "code": "TKM",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Turks and Caicos Islands",
+      "code": "TCA",
+      "formal": null,
+      "lays": null,
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": {
+        "total": 787,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Tuvalu",
+      "code": "TUV",
+      "formal": null,
+      "lays": {
+        "value": 5.9977837,
+        "year": 2020
+      },
+      "primary": {
+        "female": 72.36662,
+        "male": 79.92228,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 71.19497,
+        "male": 62.48507,
+        "year": 2018
+      },
+      "outOfSchool": {
+        "total": 860,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Uganda",
+      "code": "UGA",
+      "formal": {
+        "value": 85,
+        "year": 2020
+      },
+      "lays": {
+        "value": 4.335872,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.90298,
+        "male": 94.10053,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 21.04045,
+        "male": 23.74499,
+        "year": 2008
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Ukraine",
+      "code": "UKR",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.874516,
+        "year": 2020
+      },
+      "primary": {
+        "female": 92.65981,
+        "male": 90.72783,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 86.08094,
+        "male": 85.29221,
+        "year": 2014
+      },
+      "outOfSchool": {
+        "total": 258676,
+        "year": 2014
+      }
+    },
+    {
+      "name": "United Arab Emirates",
+      "code": "ARE",
+      "formal": {
+        "value": 94,
+        "year": 2020
+      },
+      "lays": {
+        "value": 9.645997,
+        "year": 2020
+      },
+      "primary": {
+        "female": 86.84334,
+        "male": 84.3664,
+        "year": 2013
+      },
+      "secondary": {
+        "female": 90.32952,
+        "male": 95.1514,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 32317,
+        "year": 2017
+      }
+    },
+    {
+      "name": "United Kingdom",
+      "code": "GBR",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 11.538006,
+        "year": 2020
+      },
+      "primary": {
+        "female": 99.34894,
+        "male": 99.62836,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 97.23472,
+        "male": 97.03468,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 162719,
+        "year": 2018
+      }
+    },
+    {
+      "name": "United States",
+      "code": "USA",
+      "formal": {
+        "value": 100,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.55677,
+        "year": 2020
+      },
+      "primary": {
+        "female": 94.57828,
+        "male": 94.6724,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 93.03496,
+        "male": 91.88962,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 634451,
+        "year": 2018
+      }
+    },
+    {
+      "name": "Uruguay",
+      "code": "URY",
+      "formal": {
+        "value": 99,
+        "year": 2020
+      },
+      "lays": {
+        "value": 8.551203,
+        "year": 2020
+      },
+      "primary": {
+        "female": 96.60632,
+        "male": 96.65135,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 91.12043,
+        "male": 85.42257,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 18966,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Uzbekistan",
+      "code": "UZB",
+      "formal": null,
+      "lays": {
+        "value": 9.133364,
+        "year": 2020
+      },
+      "primary": {
+        "female": 93.25238,
+        "male": 94.89071,
+        "year": 2014
+      },
+      "secondary": {
+        "female": 90.35013,
+        "male": 91.34043,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 267326,
+        "year": 2019
+      }
+    },
+    {
+      "name": "Vanuatu",
+      "code": "VUT",
+      "formal": {
+        "value": 89,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.6242585,
+        "year": 2020
+      },
+      "primary": {
+        "female": 80.60182,
+        "male": 79.13883,
+        "year": 2015
+      },
+      "secondary": {
+        "female": 49.82538,
+        "male": 48.12172,
+        "year": 2015
+      },
+      "outOfSchool": {
+        "total": 10827,
+        "year": 2015
+      }
+    },
+    {
+      "name": "Venezuela",
+      "code": "VEN",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": null,
+      "primary": {
+        "female": 87.24097,
+        "male": 87.5358,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 76.7969,
+        "male": 69.83931,
+        "year": 2017
+      },
+      "outOfSchool": {
+        "total": 806026,
+        "year": 2017
+      }
+    },
+    {
+      "name": "Vietnam",
+      "code": "VNM",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 10.680542,
+        "year": 2020
+      },
+      "primary": null,
+      "secondary": null,
+      "outOfSchool": null
+    },
+    {
+      "name": "Yemen",
+      "code": "YEM",
+      "formal": null,
+      "lays": {
+        "value": 4.1787615,
+        "year": 2020
+      },
+      "primary": {
+        "female": 78.67766,
+        "male": 89.44172,
+        "year": 2016
+      },
+      "secondary": {
+        "female": 40.19504,
+        "male": 54.71941,
+        "year": 2016
+      },
+      "outOfSchool": {
+        "total": 2211633,
+        "year": 2016
+      }
+    },
+    {
+      "name": "Zambia",
+      "code": "ZMB",
+      "formal": {
+        "value": 95,
+        "year": 2020
+      },
+      "lays": {
+        "value": 5.036293,
+        "year": 2020
+      },
+      "primary": {
+        "female": 84.92941,
+        "male": 81.42986,
+        "year": 2017
+      },
+      "secondary": {
+        "female": 10.29,
+        "male": 16.92,
+        "year": 1980
+      },
+      "outOfSchool": null
+    },
+    {
+      "name": "Zimbabwe",
+      "code": "ZWE",
+      "formal": {
+        "value": 97,
+        "year": 2020
+      },
+      "lays": {
+        "value": 7.0066104,
+        "year": 2020
+      },
+      "primary": {
+        "female": 89.42919,
+        "male": 88.45444,
+        "year": 2003
+      },
+      "secondary": {
+        "female": 48.51255,
+        "male": 48.96004,
+        "year": 2013
+      },
+      "outOfSchool": {
+        "total": 597831,
+        "year": 2013
+      }
+    }
+  ]
+}

@@ -1,21 +1,16 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { evidence as ev, describeCountry, pct, years } from "../lib/evidence";
+import { evidence, describeCountry, pct, years, type Evidence as EvidenceData } from "../lib/evidence";
 import { useRole } from "../lib/RoleContext";
 
 const card = "rounded-lg border border-rule bg-white p-4";
-const val = (y: number) => ev.world.find(w => w.year === y)?.value;
-
-export default function Evidence() {
-  const { setRole } = useRole(); const nav = useNavigate();
-  const [name, setName] = useState(ev.countries[0].name); // the list starts with Nigeria
+function EvidencePanels({ data: ev }: { data: EvidenceData }) {
+  const [name, setName] = useState(ev.countries[0].name);
   const c = ev.countries.find(x => x.name === name) ?? ev.countries[0];
   const b = ev.beyondAccess;
-  return <div className="mx-auto max-w-4xl space-y-5">
-    <header><h1 className="font-serif text-3xl font-bold">Evidence View</h1>
-      <p className="mt-1 text-lg">The supplied data shows wider education challenges but says nothing about books.</p>
-      <p className="mt-1 text-sm">Source: files supplied by the hackathon organisers. The files do not state their original publisher. Years differ by measure, so these are not all current figures.</p></header>
+  const val = (year: number) => ev.world.find(point => point.year === year)?.value;
+  return <>
 
     <section className={card} aria-labelledby="p1"><h2 id="p1" className="font-serif text-xl font-bold">1. Access has grown</h2>
       <p className="mt-1">World share of people with some formal education: <b>{pct(val(ev.world[0].year)!)}</b> in {ev.world[0].year} to <b>{pct(val(2020)!)}</b> in 2020. The series dips from {pct(val(2000)!)} in 2000 to {pct(val(2010)!)} in 2010. The file does not say which age group this covers.</p>
@@ -39,6 +34,20 @@ export default function Evidence() {
       <label className="mt-1 block text-sm">Country <select className="ml-1 rounded-md border border-book bg-white px-2 py-1" value={name} onChange={e => setName(e.target.value)}>{ev.countries.map(x => <option key={x.code}>{x.name}</option>)}</select></label>
       <table className="mt-2 w-full text-sm"><caption className="sr-only">Values for {c.name}</caption><thead><tr className="text-left"><th className="py-1 pr-2">Measure</th><th className="pr-2">Value</th><th>Year</th></tr></thead>
         <tbody>{describeCountry(c).map(r => <tr key={r.measure} className="border-t border-rule align-top"><td className="py-1 pr-2">{r.measure}</td><td className={`pr-2 ${r.value === "No data" || r.value === "Not in these files" ? "font-semibold text-warn" : ""}`}>{r.value}</td><td>{r.year ?? ""}</td></tr>)}</tbody></table></section>
+  </>;
+}
+
+export default function Evidence() {
+  const { setRole } = useRole(); const nav = useNavigate();
+  return <div className="mx-auto max-w-4xl space-y-5">
+    <header><h1 className="font-serif text-3xl font-bold">Evidence View</h1>
+      {evidence && <><p className="mt-1 text-lg">The supplied data shows wider education challenges but says nothing about books.</p>
+        <p className="mt-1 text-sm">Source: files supplied by the hackathon organisers. The files do not state their original publisher. Years differ by measure, so these are not all current figures.</p></>}</header>
+
+    {evidence ? <EvidencePanels data={evidence} /> : <section className={card} aria-labelledby="evidence-unavailable">
+      <h2 id="evidence-unavailable" className="font-serif text-xl font-bold">Education data is not available here</h2>
+      <p className="mt-1 max-w-prose">This deployment does not include the organiser dataset, so there are no national charts or country figures to show.</p>
+    </section>}
 
     <section className="rounded-lg border-2 border-book bg-book-tint p-4"><h2 className="font-serif text-xl font-bold">From national figures to one school</h2>
       <p className="mt-1 text-sm">National figures do not tell us a school's need. A school book check starts from that school's own counts.</p>
