@@ -4,7 +4,7 @@
 @import "@fontsource/atkinson-hyperlegible/latin-700.css";
 @import "tailwindcss";
 
-/* Colour tokens (contrast checked: every text pairing is at least 5:1 on page or white; the ruled-line colour is for quiet dividers only, never for control borders). */
+
 @theme {
   --color-ink: #172033;
   --color-book: #1F4E8C;
